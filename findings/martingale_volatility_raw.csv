@@ -1,0 +1,581 @@
+symbol,family,description,payout,n_trades,win_rate_pct,max_consecutive_losses,max_consecutive_wins,n_ruin_events,total_deposited,final_balance_constrained,net_result
+1HZ100V,direction_regime,1HZ100V: bet up when trailing-vol regime=low,1.92,20415,49.43,8,11,319,3200.0,12.08,-3187.92
+1HZ100V,direction_regime,1HZ100V: bet up when trailing-vol regime=low and prior 3-candle streak,1.92,5257,49.8,8,8,78,790.0,10.69,-779.31
+1HZ100V,direction_regime,1HZ100V: bet up when trailing-vol regime=low and prior 5-candle streak,1.92,1432,47.49,6,8,36,370.0,51.33,-318.67
+1HZ100V,direction_regime,1HZ100V: bet down when trailing-vol regime=low,1.92,20415,50.57,9,13,233,2340.0,20.4,-2319.6
+1HZ100V,direction_regime,1HZ100V: bet down when trailing-vol regime=low and prior 3-candle streak,1.92,5257,50.2,8,12,36,370.0,242.42,-127.58
+1HZ100V,direction_regime,1HZ100V: bet down when trailing-vol regime=low and prior 5-candle streak,1.92,1432,52.51,6,11,16,170.0,59.95,-110.05
+1HZ100V,direction_regime,1HZ100V: bet up when trailing-vol regime=mid,1.92,19105,49.46,9,12,304,3050.0,16.96,-3033.04
+1HZ100V,direction_regime,1HZ100V: bet up when trailing-vol regime=mid and prior 3-candle streak,1.92,4700,50.15,7,11,81,820.0,12.66,-807.34
+1HZ100V,direction_regime,1HZ100V: bet up when trailing-vol regime=mid and prior 5-candle streak,1.92,1182,47.63,6,7,33,340.0,9.5,-330.5
+1HZ100V,direction_regime,1HZ100V: bet down when trailing-vol regime=mid,1.92,19105,50.54,9,16,249,2500.0,21.71,-2478.29
+1HZ100V,direction_regime,1HZ100V: bet down when trailing-vol regime=mid and prior 3-candle streak,1.92,4700,49.85,8,15,63,640.0,82.7,-557.3
+1HZ100V,direction_regime,1HZ100V: bet down when trailing-vol regime=mid and prior 5-candle streak,1.92,1182,52.37,7,12,17,180.0,21.68,-158.32
+1HZ100V,direction_regime,1HZ100V: bet up when trailing-vol regime=high,1.92,20260,49.49,8,14,356,3570.0,22.82,-3547.18
+1HZ100V,direction_regime,1HZ100V: bet up when trailing-vol regime=high and prior 3-candle streak,1.92,4744,50.0,7,15,76,770.0,14.46,-755.54
+1HZ100V,direction_regime,1HZ100V: bet up when trailing-vol regime=high and prior 5-candle streak,1.92,1061,52.4,8,9,6,70.0,10.74,-59.26
+1HZ100V,direction_regime,1HZ100V: bet down when trailing-vol regime=high,1.92,20260,50.51,8,16,256,2570.0,12.13,-2557.87
+1HZ100V,direction_regime,1HZ100V: bet down when trailing-vol regime=high and prior 3-candle streak,1.92,4744,50.0,7,15,87,880.0,66.66,-813.34
+1HZ100V,direction_regime,1HZ100V: bet down when trailing-vol regime=high and prior 5-candle streak,1.92,1061,47.6,6,13,31,320.0,31.23,-288.77
+1HZ10V,direction_regime,1HZ10V: bet up when trailing-vol regime=low,1.92,20474,49.72,9,16,326,3270.0,56.56,-3213.44
+1HZ10V,direction_regime,1HZ10V: bet up when trailing-vol regime=low and prior 3-candle streak,1.92,5259,49.86,8,11,72,730.0,32.74,-697.26
+1HZ10V,direction_regime,1HZ10V: bet up when trailing-vol regime=low and prior 5-candle streak,1.92,1367,50.11,8,9,12,130.0,46.06,-83.94
+1HZ10V,direction_regime,1HZ10V: bet down when trailing-vol regime=low,1.92,20474,50.28,8,17,272,2730.0,101.79,-2628.21
+1HZ10V,direction_regime,1HZ10V: bet down when trailing-vol regime=low and prior 3-candle streak,1.92,5259,50.14,8,15,46,470.0,29.47,-440.53
+1HZ10V,direction_regime,1HZ10V: bet down when trailing-vol regime=low and prior 5-candle streak,1.92,1367,49.89,8,14,11,120.0,14.72,-105.28
+1HZ10V,direction_regime,1HZ10V: bet up when trailing-vol regime=mid,1.92,18776,50.21,9,14,203,2040.0,29.63,-2010.37
+1HZ10V,direction_regime,1HZ10V: bet up when trailing-vol regime=mid and prior 3-candle streak,1.92,4693,50.29,8,13,58,590.0,9.07,-580.93
+1HZ10V,direction_regime,1HZ10V: bet up when trailing-vol regime=mid and prior 5-candle streak,1.92,1186,49.75,6,11,23,240.0,13.82,-226.18
+1HZ10V,direction_regime,1HZ10V: bet down when trailing-vol regime=mid,1.92,18776,49.79,9,22,289,2900.0,24.29,-2875.71
+1HZ10V,direction_regime,1HZ10V: bet down when trailing-vol regime=mid and prior 3-candle streak,1.92,4693,49.71,8,16,68,690.0,68.59,-621.41
+1HZ10V,direction_regime,1HZ10V: bet down when trailing-vol regime=mid and prior 5-candle streak,1.92,1186,50.25,7,12,13,140.0,32.27,-107.73
+1HZ10V,direction_regime,1HZ10V: bet up when trailing-vol regime=high,1.92,20530,49.34,8,14,351,3520.0,11.89,-3508.11
+1HZ10V,direction_regime,1HZ10V: bet up when trailing-vol regime=high and prior 3-candle streak,1.92,4910,50.45,8,11,34,350.0,202.46,-147.54
+1HZ10V,direction_regime,1HZ10V: bet up when trailing-vol regime=high and prior 5-candle streak,1.92,1125,52.44,7,8,14,150.0,11.95,-138.05
+1HZ10V,direction_regime,1HZ10V: bet down when trailing-vol regime=high,1.92,20530,50.66,8,11,314,3150.0,40.72,-3109.28
+1HZ10V,direction_regime,1HZ10V: bet down when trailing-vol regime=high and prior 3-candle streak,1.92,4910,49.55,7,12,98,990.0,24.46,-965.54
+1HZ10V,direction_regime,1HZ10V: bet down when trailing-vol regime=high and prior 5-candle streak,1.92,1125,47.56,6,8,17,180.0,20.86,-159.14
+1HZ25V,direction_regime,1HZ25V: bet up when trailing-vol regime=low,1.92,20400,50.11,9,15,313,3140.0,12.29,-3127.71
+1HZ25V,direction_regime,1HZ25V: bet up when trailing-vol regime=low and prior 3-candle streak,1.92,5404,50.13,7,11,79,800.0,10.22,-789.78
+1HZ25V,direction_regime,1HZ25V: bet up when trailing-vol regime=low and prior 5-candle streak,1.92,1493,50.7,8,10,15,160.0,38.72,-121.28
+1HZ25V,direction_regime,1HZ25V: bet down when trailing-vol regime=low,1.92,20400,49.89,10,16,321,3220.0,17.68,-3202.32
+1HZ25V,direction_regime,1HZ25V: bet down when trailing-vol regime=low and prior 3-candle streak,1.92,5404,49.87,9,11,50,510.0,44.06,-465.94
+1HZ25V,direction_regime,1HZ25V: bet down when trailing-vol regime=low and prior 5-candle streak,1.92,1493,49.3,7,11,30,310.0,20.18,-289.82
+1HZ25V,direction_regime,1HZ25V: bet up when trailing-vol regime=mid,1.92,19007,49.71,8,14,277,2780.0,23.73,-2756.27
+1HZ25V,direction_regime,1HZ25V: bet up when trailing-vol regime=mid and prior 3-candle streak,1.92,4643,50.4,8,12,51,520.0,33.6,-486.4
+1HZ25V,direction_regime,1HZ25V: bet up when trailing-vol regime=mid and prior 5-candle streak,1.92,1076,50.65,6,12,23,240.0,13.02,-226.98
+1HZ25V,direction_regime,1HZ25V: bet down when trailing-vol regime=mid,1.92,19007,50.29,8,13,208,2090.0,122.22,-1967.78
+1HZ25V,direction_regime,1HZ25V: bet down when trailing-vol regime=mid and prior 3-candle streak,1.92,4643,49.6,8,11,59,600.0,48.75,-551.25
+1HZ25V,direction_regime,1HZ25V: bet down when trailing-vol regime=mid and prior 5-candle streak,1.92,1076,49.35,7,8,14,150.0,13.63,-136.37
+1HZ25V,direction_regime,1HZ25V: bet up when trailing-vol regime=high,1.92,20373,49.9,9,13,247,2480.0,25.62,-2454.38
+1HZ25V,direction_regime,1HZ25V: bet up when trailing-vol regime=high and prior 3-candle streak,1.92,4884,49.71,7,10,87,880.0,12.93,-867.07
+1HZ25V,direction_regime,1HZ25V: bet up when trailing-vol regime=high and prior 5-candle streak,1.92,1102,47.37,6,9,20,210.0,14.53,-195.47
+1HZ25V,direction_regime,1HZ25V: bet down when trailing-vol regime=high,1.92,20373,50.1,8,13,292,2930.0,52.93,-2877.07
+1HZ25V,direction_regime,1HZ25V: bet down when trailing-vol regime=high and prior 3-candle streak,1.92,4884,50.29,7,10,68,690.0,16.32,-673.68
+1HZ25V,direction_regime,1HZ25V: bet down when trailing-vol regime=high and prior 5-candle streak,1.92,1102,52.63,7,10,13,140.0,15.17,-124.83
+1HZ50V,direction_regime,1HZ50V: bet up when trailing-vol regime=low,1.92,20262,50.01,8,14,344,3450.0,26.75,-3423.25
+1HZ50V,direction_regime,1HZ50V: bet up when trailing-vol regime=low and prior 3-candle streak,1.92,5128,48.21,7,15,107,1080.0,53.14,-1026.86
+1HZ50V,direction_regime,1HZ50V: bet up when trailing-vol regime=low and prior 5-candle streak,1.92,1442,49.65,7,11,25,260.0,17.26,-242.74
+1HZ50V,direction_regime,1HZ50V: bet down when trailing-vol regime=low,1.92,20262,49.99,11,12,102,1030.0,12.32,-1017.68
+1HZ50V,direction_regime,1HZ50V: bet down when trailing-vol regime=low and prior 3-candle streak,1.92,5128,51.79,10,13,50,510.0,12.0,-498.0
+1HZ50V,direction_regime,1HZ50V: bet down when trailing-vol regime=low and prior 5-candle streak,1.92,1442,50.35,8,10,17,180.0,11.01,-168.99
+1HZ50V,direction_regime,1HZ50V: bet up when trailing-vol regime=mid,1.92,19103,49.49,8,11,383,3840.0,9.94,-3830.06
+1HZ50V,direction_regime,1HZ50V: bet up when trailing-vol regime=mid and prior 3-candle streak,1.92,4771,49.51,8,11,67,680.0,13.62,-666.38
+1HZ50V,direction_regime,1HZ50V: bet up when trailing-vol regime=mid and prior 5-candle streak,1.92,1177,49.53,7,9,25,260.0,21.04,-238.96
+1HZ50V,direction_regime,1HZ50V: bet down when trailing-vol regime=mid,1.92,19103,50.51,9,12,237,2380.0,16.48,-2363.52
+1HZ50V,direction_regime,1HZ50V: bet down when trailing-vol regime=mid and prior 3-candle streak,1.92,4771,50.49,8,10,48,490.0,206.29,-283.71
+1HZ50V,direction_regime,1HZ50V: bet down when trailing-vol regime=mid and prior 5-candle streak,1.92,1177,50.47,7,7,13,140.0,61.58,-78.42
+1HZ50V,direction_regime,1HZ50V: bet up when trailing-vol regime=high,1.92,20415,49.39,8,12,325,3260.0,23.68,-3236.32
+1HZ50V,direction_regime,1HZ50V: bet up when trailing-vol regime=high and prior 3-candle streak,1.92,5028,49.34,7,11,79,800.0,39.89,-760.11
+1HZ50V,direction_regime,1HZ50V: bet up when trailing-vol regime=high and prior 5-candle streak,1.92,1191,49.03,6,9,23,240.0,19.34,-220.66
+1HZ50V,direction_regime,1HZ50V: bet down when trailing-vol regime=high,1.92,20415,50.61,8,18,252,2530.0,19.46,-2510.54
+1HZ50V,direction_regime,1HZ50V: bet down when trailing-vol regime=high and prior 3-candle streak,1.92,5028,50.66,8,13,49,500.0,15.54,-484.46
+1HZ50V,direction_regime,1HZ50V: bet down when trailing-vol regime=high and prior 5-candle streak,1.92,1191,50.97,8,11,15,160.0,12.59,-147.41
+1HZ75V,direction_regime,1HZ75V: bet up when trailing-vol regime=low,1.92,20418,49.89,9,14,289,2900.0,20.05,-2879.95
+1HZ75V,direction_regime,1HZ75V: bet up when trailing-vol regime=low and prior 3-candle streak,1.92,5275,49.29,8,11,78,790.0,17.17,-772.83
+1HZ75V,direction_regime,1HZ75V: bet up when trailing-vol regime=low and prior 5-candle streak,1.92,1387,50.11,7,9,15,160.0,40.26,-119.74
+1HZ75V,direction_regime,1HZ75V: bet down when trailing-vol regime=low,1.92,20418,50.11,9,11,262,2630.0,10.98,-2619.02
+1HZ75V,direction_regime,1HZ75V: bet down when trailing-vol regime=low and prior 3-candle streak,1.92,5275,50.71,7,9,40,410.0,414.78,4.78
+1HZ75V,direction_regime,1HZ75V: bet down when trailing-vol regime=low and prior 5-candle streak,1.92,1387,49.89,7,9,11,120.0,152.78,32.78
+1HZ75V,direction_regime,1HZ75V: bet up when trailing-vol regime=mid,1.92,19130,50.17,9,13,250,2510.0,40.34,-2469.66
+1HZ75V,direction_regime,1HZ75V: bet up when trailing-vol regime=mid and prior 3-candle streak,1.92,4801,49.97,7,10,84,850.0,49.98,-800.02
+1HZ75V,direction_regime,1HZ75V: bet up when trailing-vol regime=mid and prior 5-candle streak,1.92,1187,51.14,6,13,25,260.0,23.57,-236.43
+1HZ75V,direction_regime,1HZ75V: bet down when trailing-vol regime=mid,1.92,19130,49.83,9,13,253,2540.0,50.96,-2489.04
+1HZ75V,direction_regime,1HZ75V: bet down when trailing-vol regime=mid and prior 3-candle streak,1.92,4801,50.03,8,12,95,960.0,15.92,-944.08
+1HZ75V,direction_regime,1HZ75V: bet down when trailing-vol regime=mid and prior 5-candle streak,1.92,1187,48.86,7,10,23,240.0,28.42,-211.58
+1HZ75V,direction_regime,1HZ75V: bet up when trailing-vol regime=high,1.92,20232,50.07,10,15,275,2760.0,13.1,-2746.9
+1HZ75V,direction_regime,1HZ75V: bet up when trailing-vol regime=high and prior 3-candle streak,1.92,4927,49.99,7,11,86,870.0,11.31,-858.69
+1HZ75V,direction_regime,1HZ75V: bet up when trailing-vol regime=high and prior 5-candle streak,1.92,1180,50.59,7,9,19,200.0,17.5,-182.5
+1HZ75V,direction_regime,1HZ75V: bet down when trailing-vol regime=high,1.92,20232,49.93,8,14,364,3650.0,22.96,-3627.04
+1HZ75V,direction_regime,1HZ75V: bet down when trailing-vol regime=high and prior 3-candle streak,1.92,4927,50.01,7,13,115,1160.0,13.46,-1146.54
+1HZ75V,direction_regime,1HZ75V: bet down when trailing-vol regime=high and prior 5-candle streak,1.92,1180,49.41,6,10,25,260.0,15.47,-244.53
+R_10,direction_regime,R_10: bet up when trailing-vol regime=low,1.92,20460,49.35,8,12,356,3570.0,22.58,-3547.42
+R_10,direction_regime,R_10: bet up when trailing-vol regime=low and prior 3-candle streak,1.92,5228,48.39,7,9,83,840.0,63.54,-776.46
+R_10,direction_regime,R_10: bet up when trailing-vol regime=low and prior 5-candle streak,1.92,1372,48.83,6,8,29,300.0,34.48,-265.52
+R_10,direction_regime,R_10: bet down when trailing-vol regime=low,1.92,20460,50.65,9,13,210,2110.0,13.34,-2096.66
+R_10,direction_regime,R_10: bet down when trailing-vol regime=low and prior 3-candle streak,1.92,5228,51.61,8,11,50,510.0,26.24,-483.76
+R_10,direction_regime,R_10: bet down when trailing-vol regime=low and prior 5-candle streak,1.92,1372,51.17,7,9,21,220.0,19.47,-200.53
+R_10,direction_regime,R_10: bet up when trailing-vol regime=mid,1.92,19000,49.69,8,16,287,2880.0,111.55,-2768.45
+R_10,direction_regime,R_10: bet up when trailing-vol regime=mid and prior 3-candle streak,1.92,4669,49.28,7,15,80,810.0,65.7,-744.3
+R_10,direction_regime,R_10: bet up when trailing-vol regime=mid and prior 5-candle streak,1.92,1203,47.05,6,8,26,270.0,12.59,-257.41
+R_10,direction_regime,R_10: bet down when trailing-vol regime=mid,1.92,19000,50.31,10,17,144,1450.0,44.67,-1405.33
+R_10,direction_regime,R_10: bet down when trailing-vol regime=mid and prior 3-candle streak,1.92,4669,50.72,9,15,45,460.0,14.45,-445.55
+R_10,direction_regime,R_10: bet down when trailing-vol regime=mid and prior 5-candle streak,1.92,1203,52.95,7,11,6,70.0,93.55,23.55
+R_10,direction_regime,R_10: bet up when trailing-vol regime=high,1.92,20320,50.33,9,13,238,2390.0,40.96,-2349.04
+R_10,direction_regime,R_10: bet up when trailing-vol regime=high and prior 3-candle streak,1.92,4893,51.87,8,12,46,470.0,20.3,-449.7
+R_10,direction_regime,R_10: bet up when trailing-vol regime=high and prior 5-candle streak,1.92,1151,53.26,7,8,18,190.0,14.08,-175.92
+R_10,direction_regime,R_10: bet down when trailing-vol regime=high,1.92,20320,49.67,8,14,332,3330.0,210.51,-3119.49
+R_10,direction_regime,R_10: bet down when trailing-vol regime=high and prior 3-candle streak,1.92,4893,48.13,7,10,111,1120.0,117.12,-1002.88
+R_10,direction_regime,R_10: bet down when trailing-vol regime=high and prior 5-candle streak,1.92,1151,46.74,6,8,33,340.0,26.61,-313.39
+R_100,direction_regime,R_100: bet up when trailing-vol regime=low,1.92,20363,49.97,10,13,309,3100.0,27.1,-3072.9
+R_100,direction_regime,R_100: bet up when trailing-vol regime=low and prior 3-candle streak,1.92,5226,48.56,8,13,112,1130.0,16.45,-1113.55
+R_100,direction_regime,R_100: bet up when trailing-vol regime=low and prior 5-candle streak,1.92,1411,49.4,6,12,34,350.0,15.39,-334.61
+R_100,direction_regime,R_100: bet down when trailing-vol regime=low,1.92,20363,50.03,8,17,278,2790.0,11.86,-2778.14
+R_100,direction_regime,R_100: bet down when trailing-vol regime=low and prior 3-candle streak,1.92,5226,51.44,7,14,91,920.0,101.44,-818.56
+R_100,direction_regime,R_100: bet down when trailing-vol regime=low and prior 5-candle streak,1.92,1411,50.6,7,13,27,280.0,39.28,-240.72
+R_100,direction_regime,R_100: bet up when trailing-vol regime=mid,1.92,19176,50.05,7,12,269,2700.0,52.56,-2647.44
+R_100,direction_regime,R_100: bet up when trailing-vol regime=mid and prior 3-candle streak,1.92,4701,50.73,7,13,79,800.0,36.7,-763.3
+R_100,direction_regime,R_100: bet up when trailing-vol regime=mid and prior 5-candle streak,1.92,1119,50.4,6,9,23,240.0,16.88,-223.12
+R_100,direction_regime,R_100: bet down when trailing-vol regime=mid,1.92,19176,49.95,10,12,241,2420.0,23.9,-2396.1
+R_100,direction_regime,R_100: bet down when trailing-vol regime=mid and prior 3-candle streak,1.92,4701,49.27,8,10,63,640.0,15.36,-624.64
+R_100,direction_regime,R_100: bet down when trailing-vol regime=mid and prior 5-candle streak,1.92,1119,49.6,6,8,23,240.0,79.84,-160.16
+R_100,direction_regime,R_100: bet up when trailing-vol regime=high,1.92,20241,50.19,9,15,347,3480.0,30.3,-3449.7
+R_100,direction_regime,R_100: bet up when trailing-vol regime=high and prior 3-candle streak,1.92,5044,49.46,7,12,109,1100.0,17.39,-1082.61
+R_100,direction_regime,R_100: bet up when trailing-vol regime=high and prior 5-candle streak,1.92,1184,46.96,6,8,37,380.0,10.34,-369.66
+R_100,direction_regime,R_100: bet down when trailing-vol regime=high,1.92,20241,49.81,8,13,307,3080.0,27.6,-3052.4
+R_100,direction_regime,R_100: bet down when trailing-vol regime=high and prior 3-candle streak,1.92,5044,50.54,7,11,69,700.0,59.74,-640.26
+R_100,direction_regime,R_100: bet down when trailing-vol regime=high and prior 5-candle streak,1.92,1184,53.04,6,11,11,120.0,81.06,-38.94
+R_25,direction_regime,R_25: bet up when trailing-vol regime=low,1.92,20369,50.42,8,12,316,3170.0,45.04,-3124.96
+R_25,direction_regime,R_25: bet up when trailing-vol regime=low and prior 3-candle streak,1.92,5226,50.13,7,12,82,830.0,80.43,-749.57
+R_25,direction_regime,R_25: bet up when trailing-vol regime=low and prior 5-candle streak,1.92,1428,50.49,7,8,22,230.0,30.93,-199.07
+R_25,direction_regime,R_25: bet down when trailing-vol regime=low,1.92,20369,49.58,8,14,329,3300.0,17.07,-3282.93
+R_25,direction_regime,R_25: bet down when trailing-vol regime=low and prior 3-candle streak,1.92,5226,49.87,7,10,78,790.0,11.15,-778.85
+R_25,direction_regime,R_25: bet down when trailing-vol regime=low and prior 5-candle streak,1.92,1428,49.51,7,7,27,280.0,10.34,-269.66
+R_25,direction_regime,R_25: bet up when trailing-vol regime=mid,1.92,19260,49.13,9,13,342,3430.0,11.71,-3418.29
+R_25,direction_regime,R_25: bet up when trailing-vol regime=mid and prior 3-candle streak,1.92,4809,49.78,9,13,57,580.0,24.91,-555.09
+R_25,direction_regime,R_25: bet up when trailing-vol regime=mid and prior 5-candle streak,1.92,1265,50.67,7,8,19,200.0,15.41,-184.59
+R_25,direction_regime,R_25: bet down when trailing-vol regime=mid,1.92,19260,50.87,8,13,241,2420.0,29.06,-2390.94
+R_25,direction_regime,R_25: bet down when trailing-vol regime=mid and prior 3-candle streak,1.92,4809,50.22,7,11,77,780.0,12.08,-767.92
+R_25,direction_regime,R_25: bet down when trailing-vol regime=mid and prior 5-candle streak,1.92,1265,49.33,7,10,17,180.0,29.46,-150.54
+R_25,direction_regime,R_25: bet up when trailing-vol regime=high,1.92,20151,50.15,9,12,281,2820.0,9.94,-2810.06
+R_25,direction_regime,R_25: bet up when trailing-vol regime=high and prior 3-candle streak,1.92,4921,50.21,8,11,53,540.0,118.83,-421.17
+R_25,direction_regime,R_25: bet up when trailing-vol regime=high and prior 5-candle streak,1.92,1118,48.84,6,7,21,220.0,39.28,-180.72
+R_25,direction_regime,R_25: bet down when trailing-vol regime=high,1.92,20151,49.85,8,13,319,3200.0,34.53,-3165.47
+R_25,direction_regime,R_25: bet down when trailing-vol regime=high and prior 3-candle streak,1.92,4921,49.79,7,12,72,730.0,12.35,-717.65
+R_25,direction_regime,R_25: bet down when trailing-vol regime=high and prior 5-candle streak,1.92,1118,51.16,7,9,13,140.0,11.79,-128.21
+R_50,direction_regime,R_50: bet up when trailing-vol regime=low,1.92,20422,50.25,10,16,262,2630.0,10.88,-2619.12
+R_50,direction_regime,R_50: bet up when trailing-vol regime=low and prior 3-candle streak,1.92,5148,50.1,7,17,96,970.0,27.86,-942.14
+R_50,direction_regime,R_50: bet up when trailing-vol regime=low and prior 5-candle streak,1.92,1362,50.66,6,16,20,210.0,13.66,-196.34
+R_50,direction_regime,R_50: bet down when trailing-vol regime=low,1.92,20422,49.75,8,15,295,2960.0,18.18,-2941.82
+R_50,direction_regime,R_50: bet down when trailing-vol regime=low and prior 3-candle streak,1.92,5148,49.9,9,10,74,750.0,14.56,-735.44
+R_50,direction_regime,R_50: bet down when trailing-vol regime=low and prior 5-candle streak,1.92,1362,49.34,7,10,23,240.0,18.05,-221.95
+R_50,direction_regime,R_50: bet up when trailing-vol regime=mid,1.92,18983,49.78,8,13,271,2720.0,14.64,-2705.36
+R_50,direction_regime,R_50: bet up when trailing-vol regime=mid and prior 3-candle streak,1.92,4881,50.6,8,11,71,720.0,14.24,-705.76
+R_50,direction_regime,R_50: bet up when trailing-vol regime=mid and prior 5-candle streak,1.92,1224,50.98,6,12,27,280.0,26.24,-253.76
+R_50,direction_regime,R_50: bet down when trailing-vol regime=mid,1.92,18983,50.22,8,15,308,3090.0,16.91,-3073.09
+R_50,direction_regime,R_50: bet down when trailing-vol regime=mid and prior 3-candle streak,1.92,4881,49.4,8,12,95,960.0,17.34,-942.66
+R_50,direction_regime,R_50: bet down when trailing-vol regime=mid and prior 5-candle streak,1.92,1224,49.02,6,11,33,340.0,12.29,-327.71
+R_50,direction_regime,R_50: bet up when trailing-vol regime=high,1.92,20375,50.38,9,15,276,2770.0,8.8,-2761.2
+R_50,direction_regime,R_50: bet up when trailing-vol regime=high and prior 3-candle streak,1.92,4803,50.39,8,10,42,430.0,402.06,-27.94
+R_50,direction_regime,R_50: bet up when trailing-vol regime=high and prior 5-candle streak,1.92,1088,49.17,7,8,19,200.0,10.94,-189.06
+R_50,direction_regime,R_50: bet down when trailing-vol regime=high,1.92,20375,49.62,9,13,282,2830.0,30.64,-2799.36
+R_50,direction_regime,R_50: bet down when trailing-vol regime=high and prior 3-candle streak,1.92,4803,49.61,7,12,77,780.0,93.58,-686.42
+R_50,direction_regime,R_50: bet down when trailing-vol regime=high and prior 5-candle streak,1.92,1088,50.83,6,9,23,240.0,58.11,-181.89
+R_75,direction_regime,R_75: bet up when trailing-vol regime=low,1.92,20263,50.21,9,13,253,2540.0,11.22,-2528.78
+R_75,direction_regime,R_75: bet up when trailing-vol regime=low and prior 3-candle streak,1.92,5288,50.79,8,11,88,890.0,26.93,-863.07
+R_75,direction_regime,R_75: bet up when trailing-vol regime=low and prior 5-candle streak,1.92,1467,51.26,8,8,10,110.0,23.39,-86.61
+R_75,direction_regime,R_75: bet down when trailing-vol regime=low,1.92,20263,49.79,9,15,316,3170.0,19.22,-3150.78
+R_75,direction_regime,R_75: bet down when trailing-vol regime=low and prior 3-candle streak,1.92,5288,49.21,7,12,103,1040.0,13.6,-1026.4
+R_75,direction_regime,R_75: bet down when trailing-vol regime=low and prior 5-candle streak,1.92,1467,48.74,7,12,28,290.0,10.7,-279.3
+R_75,direction_regime,R_75: bet up when trailing-vol regime=mid,1.92,19211,50.13,8,14,278,2790.0,14.5,-2775.5
+R_75,direction_regime,R_75: bet up when trailing-vol regime=mid and prior 3-candle streak,1.92,4886,50.08,7,12,88,890.0,9.14,-880.86
+R_75,direction_regime,R_75: bet up when trailing-vol regime=mid and prior 5-candle streak,1.92,1233,51.5,7,13,12,130.0,65.74,-64.26
+R_75,direction_regime,R_75: bet down when trailing-vol regime=mid,1.92,19211,49.87,8,18,282,2830.0,24.99,-2805.01
+R_75,direction_regime,R_75: bet down when trailing-vol regime=mid and prior 3-candle streak,1.92,4886,49.92,7,14,83,840.0,26.16,-813.84
+R_75,direction_regime,R_75: bet down when trailing-vol regime=mid and prior 5-candle streak,1.92,1233,48.5,6,9,27,280.0,19.09,-260.91
+R_75,direction_regime,R_75: bet up when trailing-vol regime=high,1.92,20306,49.68,9,12,296,2970.0,13.33,-2956.67
+R_75,direction_regime,R_75: bet up when trailing-vol regime=high and prior 3-candle streak,1.92,4906,50.2,7,10,74,750.0,18.0,-732.0
+R_75,direction_regime,R_75: bet up when trailing-vol regime=high and prior 5-candle streak,1.92,1102,49.91,6,8,14,150.0,52.24,-97.76
+R_75,direction_regime,R_75: bet down when trailing-vol regime=high,1.92,20306,50.32,8,17,293,2940.0,10.45,-2929.55
+R_75,direction_regime,R_75: bet down when trailing-vol regime=high and prior 3-candle streak,1.92,4906,49.8,7,14,85,860.0,8.8,-851.2
+R_75,direction_regime,R_75: bet down when trailing-vol regime=high and prior 5-candle streak,1.92,1102,50.09,6,11,22,230.0,7.2,-222.8
+1HZ100V,pricing_mispricing_higher_lower,1HZ100V HIGHER offset=10pips duration=5t: quoted payout vs empirical terminal-price probability,2.63,8639,35.41,9,8,376,3770.0,19.1,-3750.9
+1HZ100V,pricing_mispricing_higher_lower,1HZ100V LOWER offset=10pips duration=5t: quoted payout vs empirical terminal-price probability,2.63,8639,34.97,9,11,430,4310.0,16.94,-4293.06
+1HZ100V,pricing_mispricing_higher_lower,1HZ100V HIGHER offset=25pips duration=5t: quoted payout vs empirical terminal-price probability,4.86,8639,17.55,11,4,990,9910.0,18.35,-9891.65
+1HZ100V,pricing_mispricing_higher_lower,1HZ100V LOWER offset=25pips duration=5t: quoted payout vs empirical terminal-price probability,4.86,8639,17.44,10,5,1051,10520.0,13.83,-10506.17
+1HZ100V,pricing_mispricing_higher_lower,1HZ100V HIGHER offset=50pips duration=5t: quoted payout vs empirical terminal-price probability,17.54,8639,3.23,10,2,1864,18650.0,7.2,-18642.8
+1HZ100V,pricing_mispricing_higher_lower,1HZ100V LOWER offset=50pips duration=5t: quoted payout vs empirical terminal-price probability,17.56,8639,3.31,12,3,1833,18340.0,13.82,-18326.18
+1HZ100V,pricing_mispricing_higher_lower,1HZ100V HIGHER offset=100pips duration=5t: quoted payout vs empirical terminal-price probability,40.0,8639,0.01,7,1,2158,21590.0,9.6,-21580.4
+1HZ100V,pricing_mispricing_higher_lower,1HZ100V LOWER offset=100pips duration=5t: quoted payout vs empirical terminal-price probability,40.0,8639,0.03,8,1,2155,21560.0,8.8,-21551.2
+1HZ100V,pricing_mispricing_higher_lower,1HZ100V HIGHER offset=10pips duration=10t: quoted payout vs empirical terminal-price probability,2.38,4319,40.4,8,11,130,1310.0,153.91,-1156.09
+1HZ100V,pricing_mispricing_higher_lower,1HZ100V LOWER offset=10pips duration=10t: quoted payout vs empirical terminal-price probability,2.38,4319,39.27,9,9,146,1470.0,15.04,-1454.96
+1HZ100V,pricing_mispricing_higher_lower,1HZ100V HIGHER offset=25pips duration=10t: quoted payout vs empirical terminal-price probability,3.52,4319,25.82,8,11,343,3440.0,7.2,-3432.8
+1HZ100V,pricing_mispricing_higher_lower,1HZ100V LOWER offset=25pips duration=10t: quoted payout vs empirical terminal-price probability,3.52,4319,25.7,8,8,349,3500.0,23.15,-3476.85
+1HZ100V,pricing_mispricing_higher_lower,1HZ100V HIGHER offset=50pips duration=10t: quoted payout vs empirical terminal-price probability,8.12,4319,9.24,9,3,727,7280.0,9.6,-7270.4
+1HZ100V,pricing_mispricing_higher_lower,1HZ100V LOWER offset=50pips duration=10t: quoted payout vs empirical terminal-price probability,8.12,4319,8.71,12,4,720,7210.0,29.58,-7180.42
+1HZ100V,pricing_mispricing_higher_lower,1HZ100V HIGHER offset=100pips duration=10t: quoted payout vs empirical terminal-price probability,38.8,4319,0.37,8,1,1058,10590.0,7.2,-10582.8
+1HZ100V,pricing_mispricing_higher_lower,1HZ100V LOWER offset=100pips duration=10t: quoted payout vs empirical terminal-price probability,38.89,4319,0.63,12,1,1046,10470.0,4.0,-10466.0
+1HZ10V,pricing_mispricing_higher_lower,1HZ10V HIGHER offset=10pips duration=5t: quoted payout vs empirical terminal-price probability,2.45,8639,38.63,9,9,285,2860.0,12.02,-2847.98
+1HZ10V,pricing_mispricing_higher_lower,1HZ10V LOWER offset=10pips duration=5t: quoted payout vs empirical terminal-price probability,2.45,8639,39.62,9,8,264,2650.0,327.18,-2322.82
+1HZ10V,pricing_mispricing_higher_lower,1HZ10V HIGHER offset=25pips duration=5t: quoted payout vs empirical terminal-price probability,3.74,8639,25.21,10,7,654,6550.0,8.8,-6541.2
+1HZ10V,pricing_mispricing_higher_lower,1HZ10V LOWER offset=25pips duration=5t: quoted payout vs empirical terminal-price probability,3.74,8639,25.14,11,6,605,6060.0,5.79,-6054.21
+1HZ10V,pricing_mispricing_higher_lower,1HZ10V HIGHER offset=50pips duration=5t: quoted payout vs empirical terminal-price probability,9.44,8639,9.51,15,3,1389,13900.0,8.8,-13891.2
+1HZ10V,pricing_mispricing_higher_lower,1HZ10V LOWER offset=50pips duration=5t: quoted payout vs empirical terminal-price probability,9.44,8639,9.06,12,3,1423,14240.0,9.6,-14230.4
+1HZ10V,pricing_mispricing_higher_lower,1HZ10V HIGHER offset=100pips duration=5t: quoted payout vs empirical terminal-price probability,40.0,8639,0.27,8,1,2128,21290.0,7.2,-21282.8
+1HZ10V,pricing_mispricing_higher_lower,1HZ10V LOWER offset=100pips duration=5t: quoted payout vs empirical terminal-price probability,40.0,8639,0.42,8,1,2111,21120.0,9.6,-21110.4
+1HZ10V,pricing_mispricing_higher_lower,1HZ10V HIGHER offset=10pips duration=10t: quoted payout vs empirical terminal-price probability,2.28,4319,42.35,8,8,107,1080.0,27.58,-1052.42
+1HZ10V,pricing_mispricing_higher_lower,1HZ10V LOWER offset=10pips duration=10t: quoted payout vs empirical terminal-price probability,2.28,4319,42.53,8,12,105,1060.0,44.59,-1015.41
+1HZ10V,pricing_mispricing_higher_lower,1HZ10V HIGHER offset=25pips duration=10t: quoted payout vs empirical terminal-price probability,3.01,4319,31.93,10,7,200,2010.0,10.8,-1999.2
+1HZ10V,pricing_mispricing_higher_lower,1HZ10V LOWER offset=25pips duration=10t: quoted payout vs empirical terminal-price probability,3.01,4319,32.02,10,6,184,1850.0,94.28,-1755.72
+1HZ10V,pricing_mispricing_higher_lower,1HZ10V HIGHER offset=50pips duration=10t: quoted payout vs empirical terminal-price probability,5.32,4319,17.55,13,5,469,4700.0,8.8,-4691.2
+1HZ10V,pricing_mispricing_higher_lower,1HZ10V LOWER offset=50pips duration=10t: quoted payout vs empirical terminal-price probability,5.32,4319,17.48,10,3,487,4880.0,16.86,-4863.14
+1HZ10V,pricing_mispricing_higher_lower,1HZ10V HIGHER offset=100pips duration=10t: quoted payout vs empirical terminal-price probability,23.11,4319,3.2,13,2,926,9270.0,7.2,-9262.8
+1HZ10V,pricing_mispricing_higher_lower,1HZ10V LOWER offset=100pips duration=10t: quoted payout vs empirical terminal-price probability,23.12,4319,3.08,11,2,917,9180.0,4.0,-9176.0
+1HZ25V,pricing_mispricing_higher_lower,1HZ25V HIGHER offset=10pips duration=5t: quoted payout vs empirical terminal-price probability,1.96,8639,49.94,7,13,146,1470.0,18.35,-1451.65
+1HZ25V,pricing_mispricing_higher_lower,1HZ25V LOWER offset=10pips duration=5t: quoted payout vs empirical terminal-price probability,1.96,8639,49.97,8,12,150,1510.0,28.94,-1481.06
+1HZ25V,pricing_mispricing_higher_lower,1HZ25V HIGHER offset=25pips duration=5t: quoted payout vs empirical terminal-price probability,1.96,8639,49.88,7,13,146,1470.0,18.35,-1451.65
+1HZ25V,pricing_mispricing_higher_lower,1HZ25V LOWER offset=25pips duration=5t: quoted payout vs empirical terminal-price probability,1.96,8639,49.88,8,12,150,1510.0,28.94,-1481.06
+1HZ25V,pricing_mispricing_higher_lower,1HZ25V HIGHER offset=50pips duration=5t: quoted payout vs empirical terminal-price probability,1.96,8639,49.72,7,13,151,1520.0,18.35,-1501.65
+1HZ25V,pricing_mispricing_higher_lower,1HZ25V LOWER offset=50pips duration=5t: quoted payout vs empirical terminal-price probability,1.96,8639,49.81,8,12,152,1530.0,28.94,-1501.06
+1HZ25V,pricing_mispricing_higher_lower,1HZ25V HIGHER offset=100pips duration=5t: quoted payout vs empirical terminal-price probability,1.97,8639,49.46,7,13,154,1550.0,18.56,-1531.44
+1HZ25V,pricing_mispricing_higher_lower,1HZ25V LOWER offset=100pips duration=5t: quoted payout vs empirical terminal-price probability,1.97,8639,49.6,8,12,155,1560.0,29.61,-1530.39
+1HZ25V,pricing_mispricing_higher_lower,1HZ25V HIGHER offset=10pips duration=10t: quoted payout vs empirical terminal-price probability,1.95,4319,48.67,7,11,74,750.0,16.96,-733.04
+1HZ25V,pricing_mispricing_higher_lower,1HZ25V LOWER offset=10pips duration=10t: quoted payout vs empirical terminal-price probability,1.95,4319,51.31,8,16,28,290.0,229.68,-60.32
+1HZ25V,pricing_mispricing_higher_lower,1HZ25V HIGHER offset=25pips duration=10t: quoted payout vs empirical terminal-price probability,1.96,4319,48.65,7,11,74,750.0,17.25,-732.75
+1HZ25V,pricing_mispricing_higher_lower,1HZ25V LOWER offset=25pips duration=10t: quoted payout vs empirical terminal-price probability,1.96,4319,51.22,8,16,28,290.0,239.49,-50.51
+1HZ25V,pricing_mispricing_higher_lower,1HZ25V HIGHER offset=50pips duration=10t: quoted payout vs empirical terminal-price probability,1.96,4319,48.46,7,11,74,750.0,17.25,-732.75
+1HZ25V,pricing_mispricing_higher_lower,1HZ25V LOWER offset=50pips duration=10t: quoted payout vs empirical terminal-price probability,1.96,4319,51.12,8,16,31,320.0,239.49,-80.51
+1HZ25V,pricing_mispricing_higher_lower,1HZ25V HIGHER offset=100pips duration=10t: quoted payout vs empirical terminal-price probability,1.97,4319,48.39,7,11,72,730.0,17.54,-712.46
+1HZ25V,pricing_mispricing_higher_lower,1HZ25V LOWER offset=100pips duration=10t: quoted payout vs empirical terminal-price probability,1.97,4319,50.82,9,16,25,260.0,249.72,-10.28
+1HZ50V,pricing_mispricing_higher_lower,1HZ50V HIGHER offset=10pips duration=5t: quoted payout vs empirical terminal-price probability,1.96,8639,49.6,8,11,115,1160.0,303.92,-856.08
+1HZ50V,pricing_mispricing_higher_lower,1HZ50V LOWER offset=10pips duration=5t: quoted payout vs empirical terminal-price probability,1.96,8639,50.23,8,10,85,860.0,726.77,-133.23
+1HZ50V,pricing_mispricing_higher_lower,1HZ50V HIGHER offset=25pips duration=5t: quoted payout vs empirical terminal-price probability,1.96,8639,49.45,8,11,117,1180.0,302.16,-877.84
+1HZ50V,pricing_mispricing_higher_lower,1HZ50V LOWER offset=25pips duration=5t: quoted payout vs empirical terminal-price probability,1.96,8639,50.14,8,10,85,860.0,725.09,-134.91
+1HZ50V,pricing_mispricing_higher_lower,1HZ50V HIGHER offset=50pips duration=5t: quoted payout vs empirical terminal-price probability,1.97,8639,49.24,8,11,123,1240.0,320.71,-919.29
+1HZ50V,pricing_mispricing_higher_lower,1HZ50V LOWER offset=50pips duration=5t: quoted payout vs empirical terminal-price probability,1.97,8639,49.91,8,10,84,850.0,759.42,-90.58
+1HZ50V,pricing_mispricing_higher_lower,1HZ50V HIGHER offset=100pips duration=5t: quoted payout vs empirical terminal-price probability,1.99,8639,48.93,8,11,117,1180.0,354.7,-825.3
+1HZ50V,pricing_mispricing_higher_lower,1HZ50V LOWER offset=100pips duration=5t: quoted payout vs empirical terminal-price probability,1.99,8639,49.38,8,10,87,880.0,831.9,-48.1
+1HZ50V,pricing_mispricing_higher_lower,1HZ50V HIGHER offset=10pips duration=10t: quoted payout vs empirical terminal-price probability,1.96,4319,49.78,7,14,66,670.0,54.1,-615.9
+1HZ50V,pricing_mispricing_higher_lower,1HZ50V LOWER offset=10pips duration=10t: quoted payout vs empirical terminal-price probability,1.96,4319,50.01,8,10,57,580.0,73.07,-506.93
+1HZ50V,pricing_mispricing_higher_lower,1HZ50V HIGHER offset=25pips duration=10t: quoted payout vs empirical terminal-price probability,1.96,4319,49.66,7,14,66,670.0,53.68,-616.32
+1HZ50V,pricing_mispricing_higher_lower,1HZ50V LOWER offset=25pips duration=10t: quoted payout vs empirical terminal-price probability,1.96,4319,49.87,8,10,57,580.0,72.1,-507.9
+1HZ50V,pricing_mispricing_higher_lower,1HZ50V HIGHER offset=50pips duration=10t: quoted payout vs empirical terminal-price probability,1.96,4319,49.5,7,14,67,680.0,30.16,-649.84
+1HZ50V,pricing_mispricing_higher_lower,1HZ50V LOWER offset=50pips duration=10t: quoted payout vs empirical terminal-price probability,1.96,4319,49.64,8,10,58,590.0,71.7,-518.3
+1HZ50V,pricing_mispricing_higher_lower,1HZ50V HIGHER offset=100pips duration=10t: quoted payout vs empirical terminal-price probability,1.98,4319,49.29,7,14,74,750.0,32.08,-717.92
+1HZ50V,pricing_mispricing_higher_lower,1HZ50V LOWER offset=100pips duration=10t: quoted payout vs empirical terminal-price probability,1.98,4319,49.34,8,10,60,610.0,76.02,-533.98
+1HZ75V,pricing_mispricing_higher_lower,1HZ75V HIGHER offset=10pips duration=5t: quoted payout vs empirical terminal-price probability,2.03,8639,48.22,10,12,109,1100.0,44.34,-1055.66
+1HZ75V,pricing_mispricing_higher_lower,1HZ75V LOWER offset=10pips duration=5t: quoted payout vs empirical terminal-price probability,2.03,8639,47.95,9,12,129,1300.0,9.21,-1290.79
+1HZ75V,pricing_mispricing_higher_lower,1HZ75V HIGHER offset=25pips duration=5t: quoted payout vs empirical terminal-price probability,2.15,8639,45.07,11,10,137,1380.0,105.3,-1274.7
+1HZ75V,pricing_mispricing_higher_lower,1HZ75V LOWER offset=25pips duration=5t: quoted payout vs empirical terminal-price probability,2.15,8639,45.1,9,12,164,1650.0,9.26,-1640.74
+1HZ75V,pricing_mispricing_higher_lower,1HZ75V HIGHER offset=50pips duration=5t: quoted payout vs empirical terminal-price probability,2.4,8639,39.94,10,8,268,2690.0,80.88,-2609.12
+1HZ75V,pricing_mispricing_higher_lower,1HZ75V LOWER offset=50pips duration=5t: quoted payout vs empirical terminal-price probability,2.4,8639,40.75,10,9,211,2120.0,14.32,-2105.68
+1HZ75V,pricing_mispricing_higher_lower,1HZ75V HIGHER offset=100pips duration=5t: quoted payout vs empirical terminal-price probability,3.05,8639,31.29,10,7,494,4950.0,13.3,-4936.7
+1HZ75V,pricing_mispricing_higher_lower,1HZ75V LOWER offset=100pips duration=5t: quoted payout vs empirical terminal-price probability,3.05,8639,31.84,10,7,399,4000.0,22.56,-3977.44
+1HZ75V,pricing_mispricing_higher_lower,1HZ75V HIGHER offset=10pips duration=10t: quoted payout vs empirical terminal-price probability,2.01,4319,48.76,8,9,57,580.0,28.42,-551.58
+1HZ75V,pricing_mispricing_higher_lower,1HZ75V LOWER offset=10pips duration=10t: quoted payout vs empirical terminal-price probability,2.01,4319,49.25,9,9,52,530.0,34.5,-495.5
+1HZ75V,pricing_mispricing_higher_lower,1HZ75V HIGHER offset=25pips duration=10t: quoted payout vs empirical terminal-price probability,2.09,4319,46.65,9,9,40,410.0,811.34,401.34
+1HZ75V,pricing_mispricing_higher_lower,1HZ75V LOWER offset=25pips duration=10t: quoted payout vs empirical terminal-price probability,2.09,4319,47.3,8,9,69,700.0,139.1,-560.9
+1HZ75V,pricing_mispricing_higher_lower,1HZ75V HIGHER offset=50pips duration=10t: quoted payout vs empirical terminal-price probability,2.25,4319,42.95,9,9,94,950.0,23.8,-926.2
+1HZ75V,pricing_mispricing_higher_lower,1HZ75V LOWER offset=50pips duration=10t: quoted payout vs empirical terminal-price probability,2.25,4319,43.69,10,9,79,800.0,8.2,-791.8
+1HZ75V,pricing_mispricing_higher_lower,1HZ75V HIGHER offset=100pips duration=10t: quoted payout vs empirical terminal-price probability,2.64,4319,36.95,9,6,154,1550.0,29.41,-1520.59
+1HZ75V,pricing_mispricing_higher_lower,1HZ75V LOWER offset=100pips duration=10t: quoted payout vs empirical terminal-price probability,2.64,4319,37.28,11,8,119,1200.0,8.51,-1191.49
+R_10,pricing_mispricing_higher_lower,R_10 HIGHER offset=10pips duration=5t: quoted payout vs empirical terminal-price probability,2.01,8637,47.93,8,10,149,1500.0,90.31,-1409.69
+R_10,pricing_mispricing_higher_lower,R_10 LOWER offset=10pips duration=5t: quoted payout vs empirical terminal-price probability,2.01,8637,48.77,10,10,79,800.0,31.89,-768.11
+R_10,pricing_mispricing_higher_lower,R_10 HIGHER offset=25pips duration=5t: quoted payout vs empirical terminal-price probability,2.1,8637,45.69,8,9,178,1790.0,56.44,-1733.56
+R_10,pricing_mispricing_higher_lower,R_10 LOWER offset=25pips duration=5t: quoted payout vs empirical terminal-price probability,2.1,8637,46.89,9,9,147,1480.0,37.96,-1442.04
+R_10,pricing_mispricing_higher_lower,R_10 HIGHER offset=50pips duration=5t: quoted payout vs empirical terminal-price probability,2.28,8637,41.87,9,9,241,2420.0,22.0,-2398.0
+R_10,pricing_mispricing_higher_lower,R_10 LOWER offset=50pips duration=5t: quoted payout vs empirical terminal-price probability,2.28,8637,43.37,9,9,204,2050.0,17.65,-2032.35
+R_10,pricing_mispricing_higher_lower,R_10 HIGHER offset=100pips duration=5t: quoted payout vs empirical terminal-price probability,2.71,8637,34.66,10,7,378,3790.0,31.05,-3758.95
+R_10,pricing_mispricing_higher_lower,R_10 LOWER offset=100pips duration=5t: quoted payout vs empirical terminal-price probability,2.71,8637,35.96,9,7,349,3500.0,29.57,-3470.43
+R_10,pricing_mispricing_higher_lower,R_10 HIGHER offset=10pips duration=10t: quoted payout vs empirical terminal-price probability,1.99,4318,48.29,9,9,49,500.0,54.38,-445.62
+R_10,pricing_mispricing_higher_lower,R_10 LOWER offset=10pips duration=10t: quoted payout vs empirical terminal-price probability,1.99,4318,49.44,9,11,16,170.0,721.05,551.05
+R_10,pricing_mispricing_higher_lower,R_10 HIGHER offset=25pips duration=10t: quoted payout vs empirical terminal-price probability,2.06,4318,46.57,9,9,54,550.0,61.96,-488.04
+R_10,pricing_mispricing_higher_lower,R_10 LOWER offset=25pips duration=10t: quoted payout vs empirical terminal-price probability,2.06,4318,48.33,11,9,19,200.0,18.14,-181.86
+R_10,pricing_mispricing_higher_lower,R_10 HIGHER offset=50pips duration=10t: quoted payout vs empirical terminal-price probability,2.17,4318,44.07,9,9,73,740.0,76.04,-663.96
+R_10,pricing_mispricing_higher_lower,R_10 LOWER offset=50pips duration=10t: quoted payout vs empirical terminal-price probability,2.17,4318,45.46,9,9,66,670.0,20.28,-649.72
+R_10,pricing_mispricing_higher_lower,R_10 HIGHER offset=100pips duration=10t: quoted payout vs empirical terminal-price probability,2.44,4318,38.58,10,7,105,1060.0,18.3,-1041.7
+R_10,pricing_mispricing_higher_lower,R_10 LOWER offset=100pips duration=10t: quoted payout vs empirical terminal-price probability,2.44,4318,40.02,9,9,111,1120.0,26.21,-1093.79
+R_100,pricing_mispricing_higher_lower,R_100 HIGHER offset=10pips duration=5t: quoted payout vs empirical terminal-price probability,2.47,8637,37.28,8,10,366,3670.0,11.36,-3658.64
+R_100,pricing_mispricing_higher_lower,R_100 LOWER offset=10pips duration=5t: quoted payout vs empirical terminal-price probability,2.47,8637,38.17,9,8,336,3370.0,13.29,-3356.71
+R_100,pricing_mispricing_higher_lower,R_100 HIGHER offset=25pips duration=5t: quoted payout vs empirical terminal-price probability,3.99,8637,22.84,9,6,793,7940.0,8.8,-7931.2
+R_100,pricing_mispricing_higher_lower,R_100 LOWER offset=25pips duration=5t: quoted payout vs empirical terminal-price probability,3.98,8637,23.31,11,5,777,7780.0,14.36,-7765.64
+R_100,pricing_mispricing_higher_lower,R_100 HIGHER offset=50pips duration=5t: quoted payout vs empirical terminal-price probability,11.04,8637,6.74,10,3,1615,16160.0,7.2,-16152.8
+R_100,pricing_mispricing_higher_lower,R_100 LOWER offset=50pips duration=5t: quoted payout vs empirical terminal-price probability,11.05,8637,7.05,10,3,1600,16010.0,12.48,-15997.52
+R_100,pricing_mispricing_higher_lower,R_100 HIGHER offset=100pips duration=5t: quoted payout vs empirical terminal-price probability,40.0,8637,0.1,8,1,2147,21480.0,8.8,-21471.2
+R_100,pricing_mispricing_higher_lower,R_100 LOWER offset=100pips duration=5t: quoted payout vs empirical terminal-price probability,40.0,8637,0.17,8,1,2139,21400.0,9.6,-21390.4
+R_100,pricing_mispricing_higher_lower,R_100 HIGHER offset=10pips duration=10t: quoted payout vs empirical terminal-price probability,2.29,4318,40.81,8,10,126,1270.0,18.54,-1251.46
+R_100,pricing_mispricing_higher_lower,R_100 LOWER offset=10pips duration=10t: quoted payout vs empirical terminal-price probability,2.28,4318,42.17,10,8,16,170.0,1996.98,1826.98
+R_100,pricing_mispricing_higher_lower,R_100 HIGHER offset=25pips duration=10t: quoted payout vs empirical terminal-price probability,3.11,4318,29.2,9,6,291,2920.0,9.6,-2910.4
+R_100,pricing_mispricing_higher_lower,R_100 LOWER offset=25pips duration=10t: quoted payout vs empirical terminal-price probability,3.11,4318,30.64,9,6,257,2580.0,11.29,-2568.71
+R_100,pricing_mispricing_higher_lower,R_100 HIGHER offset=50pips duration=10t: quoted payout vs empirical terminal-price probability,5.92,4318,14.73,11,4,568,5690.0,9.6,-5680.4
+R_100,pricing_mispricing_higher_lower,R_100 LOWER offset=50pips duration=10t: quoted payout vs empirical terminal-price probability,5.92,4318,15.54,10,5,551,5520.0,24.51,-5495.49
+R_100,pricing_mispricing_higher_lower,R_100 HIGHER offset=100pips duration=10t: quoted payout vs empirical terminal-price probability,25.8,4318,1.76,9,2,1001,10020.0,7.2,-10012.8
+R_100,pricing_mispricing_higher_lower,R_100 LOWER offset=100pips duration=10t: quoted payout vs empirical terminal-price probability,25.87,4318,1.85,10,2,988,9890.0,7.2,-9882.8
+R_25,pricing_mispricing_higher_lower,R_25 HIGHER offset=10pips duration=5t: quoted payout vs empirical terminal-price probability,2.0,8637,49.57,9,11,75,760.0,143.6,-616.4
+R_25,pricing_mispricing_higher_lower,R_25 LOWER offset=10pips duration=5t: quoted payout vs empirical terminal-price probability,1.99,8637,48.26,8,10,142,1430.0,7.53,-1422.47
+R_25,pricing_mispricing_higher_lower,R_25 HIGHER offset=25pips duration=5t: quoted payout vs empirical terminal-price probability,2.06,8637,47.76,9,11,109,1100.0,163.34,-936.66
+R_25,pricing_mispricing_higher_lower,R_25 LOWER offset=25pips duration=5t: quoted payout vs empirical terminal-price probability,2.06,8637,46.64,9,10,154,1550.0,5.32,-1544.68
+R_25,pricing_mispricing_higher_lower,R_25 HIGHER offset=50pips duration=5t: quoted payout vs empirical terminal-price probability,2.18,8637,44.92,9,9,160,1610.0,208.88,-1401.12
+R_25,pricing_mispricing_higher_lower,R_25 LOWER offset=50pips duration=5t: quoted payout vs empirical terminal-price probability,2.18,8637,44.19,9,10,190,1910.0,5.49,-1904.51
+R_25,pricing_mispricing_higher_lower,R_25 HIGHER offset=100pips duration=5t: quoted payout vs empirical terminal-price probability,2.46,8637,39.87,9,8,256,2570.0,402.34,-2167.66
+R_25,pricing_mispricing_higher_lower,R_25 LOWER offset=100pips duration=5t: quoted payout vs empirical terminal-price probability,2.46,8637,38.8,9,9,248,2490.0,5.72,-2484.28
+R_25,pricing_mispricing_higher_lower,R_25 HIGHER offset=10pips duration=10t: quoted payout vs empirical terminal-price probability,1.98,4318,50.14,8,10,43,440.0,224.66,-215.34
+R_25,pricing_mispricing_higher_lower,R_25 LOWER offset=10pips duration=10t: quoted payout vs empirical terminal-price probability,1.98,4318,48.33,9,10,63,640.0,11.35,-628.65
+R_25,pricing_mispricing_higher_lower,R_25 HIGHER offset=25pips duration=10t: quoted payout vs empirical terminal-price probability,2.03,4318,48.89,8,10,46,470.0,268.27,-201.73
+R_25,pricing_mispricing_higher_lower,R_25 LOWER offset=25pips duration=10t: quoted payout vs empirical terminal-price probability,2.03,4318,47.34,9,8,62,630.0,11.97,-618.03
+R_25,pricing_mispricing_higher_lower,R_25 HIGHER offset=50pips duration=10t: quoted payout vs empirical terminal-price probability,2.11,4318,46.83,8,10,78,790.0,99.79,-690.21
+R_25,pricing_mispricing_higher_lower,R_25 LOWER offset=50pips duration=10t: quoted payout vs empirical terminal-price probability,2.11,4318,45.74,8,8,85,860.0,10.88,-849.12
+R_25,pricing_mispricing_higher_lower,R_25 HIGHER offset=100pips duration=10t: quoted payout vs empirical terminal-price probability,2.29,4318,43.61,9,10,77,780.0,114.09,-665.91
+R_25,pricing_mispricing_higher_lower,R_25 LOWER offset=100pips duration=10t: quoted payout vs empirical terminal-price probability,2.29,4318,41.57,9,7,130,1310.0,11.28,-1298.72
+R_50,pricing_mispricing_higher_lower,R_50 HIGHER offset=10pips duration=5t: quoted payout vs empirical terminal-price probability,2.01,8637,47.97,8,13,198,1990.0,20.67,-1969.33
+R_50,pricing_mispricing_higher_lower,R_50 LOWER offset=10pips duration=5t: quoted payout vs empirical terminal-price probability,2.01,8637,49.18,8,14,152,1530.0,12.46,-1517.54
+R_50,pricing_mispricing_higher_lower,R_50 HIGHER offset=25pips duration=5t: quoted payout vs empirical terminal-price probability,2.1,8637,46.3,8,13,217,2180.0,23.08,-2156.92
+R_50,pricing_mispricing_higher_lower,R_50 LOWER offset=25pips duration=5t: quoted payout vs empirical terminal-price probability,2.1,8637,47.04,8,14,180,1810.0,13.04,-1796.96
+R_50,pricing_mispricing_higher_lower,R_50 HIGHER offset=50pips duration=5t: quoted payout vs empirical terminal-price probability,2.26,8637,43.66,9,10,214,2150.0,28.01,-2121.99
+R_50,pricing_mispricing_higher_lower,R_50 LOWER offset=50pips duration=5t: quoted payout vs empirical terminal-price probability,2.26,8637,43.81,8,10,208,2090.0,34.6,-2055.4
+R_50,pricing_mispricing_higher_lower,R_50 HIGHER offset=100pips duration=5t: quoted payout vs empirical terminal-price probability,2.67,8637,36.55,9,10,359,3600.0,18.56,-3581.44
+R_50,pricing_mispricing_higher_lower,R_50 LOWER offset=100pips duration=5t: quoted payout vs empirical terminal-price probability,2.67,8637,37.41,11,10,289,2900.0,48.04,-2851.96
+R_50,pricing_mispricing_higher_lower,R_50 HIGHER offset=10pips duration=10t: quoted payout vs empirical terminal-price probability,1.99,4318,48.8,7,17,88,890.0,18.61,-871.39
+R_50,pricing_mispricing_higher_lower,R_50 LOWER offset=10pips duration=10t: quoted payout vs empirical terminal-price probability,1.99,4318,49.42,7,15,63,640.0,256.66,-383.34
+R_50,pricing_mispricing_higher_lower,R_50 HIGHER offset=25pips duration=10t: quoted payout vs empirical terminal-price probability,2.05,4318,47.2,8,17,100,1010.0,18.66,-991.34
+R_50,pricing_mispricing_higher_lower,R_50 LOWER offset=25pips duration=10t: quoted payout vs empirical terminal-price probability,2.05,4318,48.1,8,15,67,680.0,311.46,-368.54
+R_50,pricing_mispricing_higher_lower,R_50 HIGHER offset=50pips duration=10t: quoted payout vs empirical terminal-price probability,2.16,4318,44.97,7,14,136,1370.0,20.99,-1349.01
+R_50,pricing_mispricing_higher_lower,R_50 LOWER offset=50pips duration=10t: quoted payout vs empirical terminal-price probability,2.16,4318,45.74,8,13,81,820.0,422.11,-397.89
+R_50,pricing_mispricing_higher_lower,R_50 HIGHER offset=100pips duration=10t: quoted payout vs empirical terminal-price probability,2.42,4318,40.5,8,9,159,1600.0,26.61,-1573.39
+R_50,pricing_mispricing_higher_lower,R_50 LOWER offset=100pips duration=10t: quoted payout vs empirical terminal-price probability,2.42,4318,41.13,9,11,115,1160.0,274.66,-885.34
+R_75,pricing_mispricing_higher_lower,R_75 HIGHER offset=10pips duration=5t: quoted payout vs empirical terminal-price probability,1.95,8637,50.64,8,14,124,1250.0,80.34,-1169.66
+R_75,pricing_mispricing_higher_lower,R_75 LOWER offset=10pips duration=5t: quoted payout vs empirical terminal-price probability,1.95,8637,49.36,7,15,131,1320.0,129.96,-1190.04
+R_75,pricing_mispricing_higher_lower,R_75 HIGHER offset=25pips duration=5t: quoted payout vs empirical terminal-price probability,1.95,8637,50.64,8,14,124,1250.0,80.34,-1169.66
+R_75,pricing_mispricing_higher_lower,R_75 LOWER offset=25pips duration=5t: quoted payout vs empirical terminal-price probability,1.95,8637,49.36,7,15,131,1320.0,129.96,-1190.04
+R_75,pricing_mispricing_higher_lower,R_75 HIGHER offset=50pips duration=5t: quoted payout vs empirical terminal-price probability,1.95,8637,50.63,8,14,124,1250.0,80.34,-1169.66
+R_75,pricing_mispricing_higher_lower,R_75 LOWER offset=50pips duration=5t: quoted payout vs empirical terminal-price probability,1.95,8637,49.36,7,15,131,1320.0,129.96,-1190.04
+R_75,pricing_mispricing_higher_lower,R_75 HIGHER offset=100pips duration=5t: quoted payout vs empirical terminal-price probability,1.95,8637,50.63,8,14,124,1250.0,80.34,-1169.66
+R_75,pricing_mispricing_higher_lower,R_75 LOWER offset=100pips duration=5t: quoted payout vs empirical terminal-price probability,1.95,8637,49.35,7,15,131,1320.0,129.96,-1190.04
+R_75,pricing_mispricing_higher_lower,R_75 HIGHER offset=10pips duration=10t: quoted payout vs empirical terminal-price probability,1.95,4318,49.81,7,14,66,670.0,31.88,-638.12
+R_75,pricing_mispricing_higher_lower,R_75 LOWER offset=10pips duration=10t: quoted payout vs empirical terminal-price probability,1.95,4318,50.16,8,12,46,470.0,191.34,-278.66
+R_75,pricing_mispricing_higher_lower,R_75 HIGHER offset=25pips duration=10t: quoted payout vs empirical terminal-price probability,1.95,4318,49.81,7,14,66,670.0,31.88,-638.12
+R_75,pricing_mispricing_higher_lower,R_75 LOWER offset=25pips duration=10t: quoted payout vs empirical terminal-price probability,1.95,4318,50.16,8,12,46,470.0,191.34,-278.66
+R_75,pricing_mispricing_higher_lower,R_75 HIGHER offset=50pips duration=10t: quoted payout vs empirical terminal-price probability,1.95,4318,49.81,7,14,66,670.0,31.88,-638.12
+R_75,pricing_mispricing_higher_lower,R_75 LOWER offset=50pips duration=10t: quoted payout vs empirical terminal-price probability,1.95,4318,50.16,8,12,46,470.0,191.34,-278.66
+R_75,pricing_mispricing_higher_lower,R_75 HIGHER offset=100pips duration=10t: quoted payout vs empirical terminal-price probability,1.95,4318,49.81,7,14,66,670.0,31.88,-638.12
+R_75,pricing_mispricing_higher_lower,R_75 LOWER offset=100pips duration=10t: quoted payout vs empirical terminal-price probability,1.95,4318,50.16,8,12,46,470.0,191.34,-278.66
+1HZ100V,pricing_mispricing_regime_higher_lower,1HZ100V HIGHER offset=25pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,4.86,2924,17.89,10,4,315,3160.0,6.69,-3153.31
+1HZ100V,pricing_mispricing_regime_higher_lower,1HZ100V LOWER offset=25pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,4.86,2924,17.37,9,5,346,3470.0,24.87,-3445.13
+1HZ100V,pricing_mispricing_regime_higher_lower,1HZ100V HIGHER offset=50pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,17.54,2924,3.21,9,2,625,6260.0,8.8,-6251.2
+1HZ100V,pricing_mispricing_regime_higher_lower,1HZ100V LOWER offset=50pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,17.56,2924,2.91,10,3,645,6460.0,7.2,-6452.8
+1HZ100V,pricing_mispricing_regime_higher_lower,1HZ100V HIGHER offset=25pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,3.52,1462,25.58,9,9,122,1230.0,12.83,-1217.17
+1HZ100V,pricing_mispricing_regime_higher_lower,1HZ100V LOWER offset=25pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,3.52,1462,25.85,9,5,107,1080.0,13.23,-1066.77
+1HZ100V,pricing_mispricing_regime_higher_lower,1HZ100V HIGHER offset=50pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,8.12,1462,9.37,12,3,241,2420.0,7.2,-2412.8
+1HZ100V,pricing_mispricing_regime_higher_lower,1HZ100V LOWER offset=50pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,8.12,1462,8.76,10,2,245,2460.0,4.0,-2456.0
+1HZ100V,pricing_mispricing_regime_higher_lower,1HZ100V HIGHER offset=25pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,4.86,2715,16.76,14,5,294,2950.0,169.36,-2780.64
+1HZ100V,pricing_mispricing_regime_higher_lower,1HZ100V LOWER offset=25pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,4.86,2715,17.68,10,4,293,2940.0,14.23,-2925.77
+1HZ100V,pricing_mispricing_regime_higher_lower,1HZ100V HIGHER offset=50pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,17.54,2715,2.95,13,2,593,5940.0,9.6,-5930.4
+1HZ100V,pricing_mispricing_regime_higher_lower,1HZ100V LOWER offset=50pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,17.56,2715,3.72,9,2,573,5740.0,48.14,-5691.86
+1HZ100V,pricing_mispricing_regime_higher_lower,1HZ100V HIGHER offset=25pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,3.52,1352,25.44,9,4,105,1060.0,4.0,-1056.0
+1HZ100V,pricing_mispricing_regime_higher_lower,1HZ100V LOWER offset=25pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,3.52,1352,26.78,9,7,94,950.0,21.94,-928.06
+1HZ100V,pricing_mispricing_regime_higher_lower,1HZ100V HIGHER offset=50pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,8.12,1352,9.62,11,3,204,2050.0,7.2,-2042.8
+1HZ100V,pricing_mispricing_regime_higher_lower,1HZ100V LOWER offset=50pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,8.12,1352,9.47,8,3,230,2310.0,27.18,-2282.82
+1HZ100V,pricing_mispricing_regime_higher_lower,1HZ100V HIGHER offset=25pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,4.86,2890,17.96,9,3,317,3180.0,229.82,-2950.18
+1HZ100V,pricing_mispricing_regime_higher_lower,1HZ100V LOWER offset=25pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,4.86,2890,17.3,13,4,337,3380.0,11.14,-3368.86
+1HZ100V,pricing_mispricing_regime_higher_lower,1HZ100V HIGHER offset=50pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,17.54,2890,3.49,11,2,610,6110.0,4.0,-6106.0
+1HZ100V,pricing_mispricing_regime_higher_lower,1HZ100V LOWER offset=50pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,17.56,2890,3.29,10,2,628,6290.0,8.8,-6281.2
+1HZ100V,pricing_mispricing_regime_higher_lower,1HZ100V HIGHER offset=25pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,3.52,1450,26.55,9,3,90,910.0,13.58,-896.42
+1HZ100V,pricing_mispricing_regime_higher_lower,1HZ100V LOWER offset=25pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,3.52,1450,24.83,9,5,118,1190.0,12.43,-1177.57
+1HZ100V,pricing_mispricing_regime_higher_lower,1HZ100V HIGHER offset=50pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,8.12,1450,8.69,8,3,250,2510.0,7.2,-2502.8
+1HZ100V,pricing_mispricing_regime_higher_lower,1HZ100V LOWER offset=50pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,8.12,1450,8.07,9,3,255,2560.0,14.9,-2545.1
+1HZ10V,pricing_mispricing_regime_higher_lower,1HZ10V HIGHER offset=25pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,3.74,2881,25.03,9,7,208,2090.0,4.0,-2086.0
+1HZ10V,pricing_mispricing_regime_higher_lower,1HZ10V LOWER offset=25pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,3.74,2881,24.78,8,5,225,2260.0,104.78,-2155.22
+1HZ10V,pricing_mispricing_regime_higher_lower,1HZ10V HIGHER offset=50pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,9.44,2881,9.02,9,3,492,4930.0,9.6,-4920.4
+1HZ10V,pricing_mispricing_regime_higher_lower,1HZ10V LOWER offset=50pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,9.44,2881,8.75,11,3,483,4840.0,7.2,-4832.8
+1HZ10V,pricing_mispricing_regime_higher_lower,1HZ10V HIGHER offset=25pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,3.01,1450,31.66,9,5,62,630.0,12.02,-617.98
+1HZ10V,pricing_mispricing_regime_higher_lower,1HZ10V LOWER offset=25pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,3.01,1450,31.52,9,5,79,800.0,81.79,-718.21
+1HZ10V,pricing_mispricing_regime_higher_lower,1HZ10V HIGHER offset=50pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,5.32,1450,17.79,8,4,178,1790.0,8.8,-1781.2
+1HZ10V,pricing_mispricing_regime_higher_lower,1HZ10V LOWER offset=50pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,5.32,1450,16.97,8,3,176,1770.0,12.48,-1757.52
+1HZ10V,pricing_mispricing_regime_higher_lower,1HZ10V HIGHER offset=25pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,3.74,2731,25.27,9,5,206,2070.0,8.8,-2061.2
+1HZ10V,pricing_mispricing_regime_higher_lower,1HZ10V LOWER offset=25pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,3.74,2731,25.78,11,6,173,1740.0,58.74,-1681.26
+1HZ10V,pricing_mispricing_regime_higher_lower,1HZ10V HIGHER offset=50pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,9.44,2731,9.45,10,3,441,4420.0,7.2,-4412.8
+1HZ10V,pricing_mispricing_regime_higher_lower,1HZ10V LOWER offset=50pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,9.44,2731,8.97,10,3,440,4410.0,16.26,-4393.74
+1HZ10V,pricing_mispricing_regime_higher_lower,1HZ10V HIGHER offset=25pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,3.01,1358,31.0,8,6,78,790.0,9.6,-780.4
+1HZ10V,pricing_mispricing_regime_higher_lower,1HZ10V LOWER offset=25pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,3.01,1358,32.47,9,5,56,570.0,195.98,-374.02
+1HZ10V,pricing_mispricing_regime_higher_lower,1HZ10V HIGHER offset=50pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,5.32,1358,16.64,8,4,171,1720.0,9.6,-1710.4
+1HZ10V,pricing_mispricing_regime_higher_lower,1HZ10V LOWER offset=50pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,5.32,1358,17.08,9,3,154,1550.0,72.69,-1477.31
+1HZ10V,pricing_mispricing_regime_higher_lower,1HZ10V HIGHER offset=25pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,3.74,2917,25.64,9,9,208,2090.0,23.22,-2066.78
+1HZ10V,pricing_mispricing_regime_higher_lower,1HZ10V LOWER offset=25pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,3.74,2917,25.09,10,6,208,2090.0,5.79,-2084.21
+1HZ10V,pricing_mispricing_regime_higher_lower,1HZ10V HIGHER offset=50pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,9.44,2917,10.04,11,3,440,4410.0,8.8,-4401.2
+1HZ10V,pricing_mispricing_regime_higher_lower,1HZ10V LOWER offset=50pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,9.44,2917,9.46,9,3,470,4710.0,4.0,-4706.0
+1HZ10V,pricing_mispricing_regime_higher_lower,1HZ10V HIGHER offset=25pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,3.01,1456,33.17,9,7,59,600.0,280.05,-319.95
+1HZ10V,pricing_mispricing_regime_higher_lower,1HZ10V LOWER offset=25pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,3.01,1456,32.07,8,6,78,790.0,11.21,-778.79
+1HZ10V,pricing_mispricing_regime_higher_lower,1HZ10V HIGHER offset=50pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,5.32,1456,18.2,8,4,172,1730.0,8.8,-1721.2
+1HZ10V,pricing_mispricing_regime_higher_lower,1HZ10V LOWER offset=50pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,5.32,1456,18.2,9,3,171,1720.0,8.8,-1711.2
+1HZ25V,pricing_mispricing_regime_higher_lower,1HZ25V HIGHER offset=25pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,1.96,2904,50.41,9,10,26,270.0,21.38,-248.62
+1HZ25V,pricing_mispricing_regime_higher_lower,1HZ25V LOWER offset=25pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,1.96,2904,49.35,7,9,50,510.0,12.82,-497.18
+1HZ25V,pricing_mispricing_regime_higher_lower,1HZ25V HIGHER offset=50pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,1.96,2904,50.31,9,10,26,270.0,21.38,-248.62
+1HZ25V,pricing_mispricing_regime_higher_lower,1HZ25V LOWER offset=50pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,1.96,2904,49.21,7,9,53,540.0,12.82,-527.18
+1HZ25V,pricing_mispricing_regime_higher_lower,1HZ25V HIGHER offset=25pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,1.96,1447,49.41,7,9,30,310.0,44.03,-265.97
+1HZ25V,pricing_mispricing_regime_higher_lower,1HZ25V LOWER offset=25pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,1.96,1447,50.38,7,9,26,270.0,10.75,-259.25
+1HZ25V,pricing_mispricing_regime_higher_lower,1HZ25V HIGHER offset=50pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,1.96,1447,49.07,6,9,32,330.0,44.03,-285.97
+1HZ25V,pricing_mispricing_regime_higher_lower,1HZ25V LOWER offset=50pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,1.96,1447,50.31,7,9,26,270.0,10.75,-259.25
+1HZ25V,pricing_mispricing_regime_higher_lower,1HZ25V HIGHER offset=25pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,1.96,2730,48.35,7,10,53,540.0,12.62,-527.38
+1HZ25V,pricing_mispricing_regime_higher_lower,1HZ25V LOWER offset=25pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,1.96,2730,51.36,8,10,17,180.0,278.29,98.29
+1HZ25V,pricing_mispricing_regime_higher_lower,1HZ25V HIGHER offset=50pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,1.96,2730,48.21,7,10,53,540.0,12.62,-527.38
+1HZ25V,pricing_mispricing_regime_higher_lower,1HZ25V LOWER offset=50pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,1.96,2730,51.36,8,10,17,180.0,278.29,98.29
+1HZ25V,pricing_mispricing_regime_higher_lower,1HZ25V HIGHER offset=25pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,1.96,1350,46.07,6,7,41,420.0,18.38,-401.62
+1HZ25V,pricing_mispricing_regime_higher_lower,1HZ25V LOWER offset=25pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,1.96,1350,53.78,6,13,6,70.0,246.66,176.66
+1HZ25V,pricing_mispricing_regime_higher_lower,1HZ25V HIGHER offset=50pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,1.96,1350,45.93,6,7,41,420.0,18.38,-401.62
+1HZ25V,pricing_mispricing_regime_higher_lower,1HZ25V LOWER offset=50pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,1.96,1350,53.7,6,13,6,70.0,246.24,176.24
+1HZ25V,pricing_mispricing_regime_higher_lower,1HZ25V HIGHER offset=25pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,1.96,2895,50.71,7,12,47,480.0,19.04,-460.96
+1HZ25V,pricing_mispricing_regime_higher_lower,1HZ25V LOWER offset=25pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,1.96,2895,49.08,8,12,46,470.0,25.71,-444.29
+1HZ25V,pricing_mispricing_regime_higher_lower,1HZ25V HIGHER offset=50pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,1.96,2895,50.5,7,12,47,480.0,19.04,-460.96
+1HZ25V,pricing_mispricing_regime_higher_lower,1HZ25V LOWER offset=50pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,1.96,2895,49.02,8,12,46,470.0,25.71,-444.29
+1HZ25V,pricing_mispricing_regime_higher_lower,1HZ25V HIGHER offset=25pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,1.96,1467,50.44,7,10,23,240.0,26.86,-213.14
+1HZ25V,pricing_mispricing_regime_higher_lower,1HZ25V LOWER offset=25pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,1.96,1467,49.49,7,11,25,260.0,19.58,-240.42
+1HZ25V,pricing_mispricing_regime_higher_lower,1HZ25V HIGHER offset=50pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,1.96,1467,50.37,7,10,23,240.0,26.86,-213.14
+1HZ25V,pricing_mispricing_regime_higher_lower,1HZ25V LOWER offset=50pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,1.96,1467,49.35,7,11,25,260.0,19.58,-240.42
+1HZ50V,pricing_mispricing_regime_higher_lower,1HZ50V HIGHER offset=25pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,1.96,2943,48.9,7,10,51,520.0,16.75,-503.25
+1HZ50V,pricing_mispricing_regime_higher_lower,1HZ50V LOWER offset=25pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,1.96,2943,50.73,8,11,23,240.0,265.46,25.46
+1HZ50V,pricing_mispricing_regime_higher_lower,1HZ50V HIGHER offset=50pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,1.97,2943,48.62,7,10,52,530.0,16.96,-513.04
+1HZ50V,pricing_mispricing_regime_higher_lower,1HZ50V LOWER offset=50pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,1.97,2943,50.36,8,11,37,380.0,17.75,-362.25
+1HZ50V,pricing_mispricing_regime_higher_lower,1HZ50V HIGHER offset=25pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,1.96,1466,51.09,8,10,15,160.0,58.35,-101.65
+1HZ50V,pricing_mispricing_regime_higher_lower,1HZ50V LOWER offset=25pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,1.96,1466,48.5,7,9,28,290.0,27.52,-262.48
+1HZ50V,pricing_mispricing_regime_higher_lower,1HZ50V HIGHER offset=50pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,1.96,1466,50.89,8,10,17,180.0,15.12,-164.88
+1HZ50V,pricing_mispricing_regime_higher_lower,1HZ50V LOWER offset=50pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,1.96,1466,48.09,7,9,31,320.0,27.52,-292.48
+1HZ50V,pricing_mispricing_regime_higher_lower,1HZ50V HIGHER offset=25pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,1.96,2686,50.37,8,9,41,420.0,9.94,-410.06
+1HZ50V,pricing_mispricing_regime_higher_lower,1HZ50V LOWER offset=25pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,1.96,2686,49.18,8,10,42,430.0,77.62,-352.38
+1HZ50V,pricing_mispricing_regime_higher_lower,1HZ50V HIGHER offset=50pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,1.97,2686,50.22,8,9,42,430.0,9.95,-420.05
+1HZ50V,pricing_mispricing_regime_higher_lower,1HZ50V LOWER offset=50pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,1.97,2686,48.99,8,10,42,430.0,79.91,-350.09
+1HZ50V,pricing_mispricing_regime_higher_lower,1HZ50V HIGHER offset=25pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,1.96,1340,49.48,8,8,4,50.0,26.4,-23.6
+1HZ50V,pricing_mispricing_regime_higher_lower,1HZ50V LOWER offset=25pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,1.96,1340,49.85,8,8,15,160.0,17.71,-142.29
+1HZ50V,pricing_mispricing_regime_higher_lower,1HZ50V HIGHER offset=50pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,1.96,1340,49.33,8,8,4,50.0,26.4,-23.6
+1HZ50V,pricing_mispricing_regime_higher_lower,1HZ50V LOWER offset=50pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,1.96,1340,49.7,8,8,16,170.0,17.7,-152.3
+1HZ50V,pricing_mispricing_regime_higher_lower,1HZ50V HIGHER offset=25pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,1.96,2900,49.24,8,11,48,490.0,10.66,-479.34
+1HZ50V,pricing_mispricing_regime_higher_lower,1HZ50V LOWER offset=25pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,1.96,2900,50.34,9,10,39,400.0,14.05,-385.95
+1HZ50V,pricing_mispricing_regime_higher_lower,1HZ50V HIGHER offset=50pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,1.97,2900,49.03,8,11,48,490.0,10.69,-479.31
+1HZ50V,pricing_mispricing_regime_higher_lower,1HZ50V LOWER offset=50pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,1.97,2900,50.24,9,10,39,400.0,14.14,-385.86
+1HZ50V,pricing_mispricing_regime_higher_lower,1HZ50V HIGHER offset=25pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,1.96,1458,48.56,6,10,29,300.0,25.41,-274.59
+1HZ50V,pricing_mispricing_regime_higher_lower,1HZ50V LOWER offset=25pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,1.96,1458,51.1,7,8,22,230.0,13.49,-216.51
+1HZ50V,pricing_mispricing_regime_higher_lower,1HZ50V HIGHER offset=50pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,1.96,1458,48.42,6,10,29,300.0,25.41,-274.59
+1HZ50V,pricing_mispricing_regime_higher_lower,1HZ50V LOWER offset=50pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,1.96,1458,50.96,7,8,22,230.0,13.49,-216.51
+1HZ75V,pricing_mispricing_regime_higher_lower,1HZ75V HIGHER offset=25pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.15,2964,45.99,7,10,76,770.0,46.96,-723.04
+1HZ75V,pricing_mispricing_regime_higher_lower,1HZ75V LOWER offset=25pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.15,2964,43.79,8,11,81,820.0,14.14,-805.86
+1HZ75V,pricing_mispricing_regime_higher_lower,1HZ75V HIGHER offset=50pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.4,2964,40.32,8,9,110,1110.0,31.52,-1078.48
+1HZ75V,pricing_mispricing_regime_higher_lower,1HZ75V LOWER offset=50pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.4,2964,39.71,10,11,84,850.0,16.08,-833.92
+1HZ75V,pricing_mispricing_regime_higher_lower,1HZ75V HIGHER offset=25pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.09,1479,47.4,7,9,30,310.0,36.96,-273.04
+1HZ75V,pricing_mispricing_regime_higher_lower,1HZ75V LOWER offset=25pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.09,1479,46.11,7,7,49,500.0,11.56,-488.44
+1HZ75V,pricing_mispricing_regime_higher_lower,1HZ75V HIGHER offset=50pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.25,1479,43.41,9,9,19,200.0,12.2,-187.8
+1HZ75V,pricing_mispricing_regime_higher_lower,1HZ75V LOWER offset=50pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.25,1479,42.26,9,7,44,450.0,12.2,-437.8
+1HZ75V,pricing_mispricing_regime_higher_lower,1HZ75V HIGHER offset=25pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.15,2674,45.55,9,11,42,430.0,83.98,-346.02
+1HZ75V,pricing_mispricing_regime_higher_lower,1HZ75V LOWER offset=25pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.15,2674,44.91,8,9,51,520.0,8.64,-511.36
+1HZ75V,pricing_mispricing_regime_higher_lower,1HZ75V HIGHER offset=50pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.4,2674,40.69,8,9,72,730.0,119.68,-610.32
+1HZ75V,pricing_mispricing_regime_higher_lower,1HZ75V LOWER offset=50pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.4,2674,41.4,9,7,62,630.0,9.04,-620.96
+1HZ75V,pricing_mispricing_regime_higher_lower,1HZ75V HIGHER offset=25pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.09,1353,47.75,7,14,27,280.0,41.08,-238.92
+1HZ75V,pricing_mispricing_regime_higher_lower,1HZ75V LOWER offset=25pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.09,1353,46.27,8,9,12,130.0,10.47,-119.53
+1HZ75V,pricing_mispricing_regime_higher_lower,1HZ75V HIGHER offset=50pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.25,1353,44.49,8,14,28,290.0,52.9,-237.1
+1HZ75V,pricing_mispricing_regime_higher_lower,1HZ75V LOWER offset=50pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.25,1353,42.79,7,9,30,310.0,9.6,-300.4
+1HZ75V,pricing_mispricing_regime_higher_lower,1HZ75V HIGHER offset=25pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.15,2891,43.72,7,9,85,860.0,50.48,-809.52
+1HZ75V,pricing_mispricing_regime_higher_lower,1HZ75V LOWER offset=25pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.15,2891,46.52,7,8,62,630.0,207.76,-422.24
+1HZ75V,pricing_mispricing_regime_higher_lower,1HZ75V HIGHER offset=50pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.4,2891,38.91,7,8,126,1270.0,13.28,-1256.72
+1HZ75V,pricing_mispricing_regime_higher_lower,1HZ75V LOWER offset=50pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.4,2891,41.13,9,8,65,660.0,10.24,-649.76
+1HZ75V,pricing_mispricing_regime_higher_lower,1HZ75V HIGHER offset=25pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.09,1432,45.04,6,8,42,430.0,22.48,-407.52
+1HZ75V,pricing_mispricing_regime_higher_lower,1HZ75V LOWER offset=25pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.09,1432,49.23,7,8,20,210.0,99.64,-110.36
+1HZ75V,pricing_mispricing_regime_higher_lower,1HZ75V HIGHER offset=50pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.25,1432,41.13,6,7,51,520.0,27.7,-492.3
+1HZ75V,pricing_mispricing_regime_higher_lower,1HZ75V LOWER offset=50pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.25,1432,45.81,7,8,34,350.0,22.8,-327.2
+R_10,pricing_mispricing_regime_higher_lower,R_10 HIGHER offset=25pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.1,2854,47.62,8,9,35,360.0,41.2,-318.8
+R_10,pricing_mispricing_regime_higher_lower,R_10 LOWER offset=25pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.1,2854,45.48,8,10,41,420.0,18.44,-401.56
+R_10,pricing_mispricing_regime_higher_lower,R_10 HIGHER offset=50pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.28,2854,44.04,8,7,53,540.0,18.21,-521.79
+R_10,pricing_mispricing_regime_higher_lower,R_10 LOWER offset=50pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.28,2854,41.98,8,7,72,730.0,10.62,-719.38
+R_10,pricing_mispricing_regime_higher_lower,R_10 HIGHER offset=25pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.06,1423,49.61,7,8,7,80.0,226.06,146.06
+R_10,pricing_mispricing_regime_higher_lower,R_10 LOWER offset=25pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.06,1423,45.89,9,7,11,120.0,12.48,-107.52
+R_10,pricing_mispricing_regime_higher_lower,R_10 HIGHER offset=50pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.17,1423,46.8,7,8,16,170.0,94.17,-75.83
+R_10,pricing_mispricing_regime_higher_lower,R_10 LOWER offset=50pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.17,1423,42.87,9,6,15,160.0,13.03,-146.97
+R_10,pricing_mispricing_regime_higher_lower,R_10 HIGHER offset=25pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.1,2780,44.68,7,10,73,740.0,18.56,-721.44
+R_10,pricing_mispricing_regime_higher_lower,R_10 LOWER offset=25pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.1,2780,48.27,7,12,53,540.0,19.52,-520.48
+R_10,pricing_mispricing_regime_higher_lower,R_10 HIGHER offset=50pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.28,2780,40.79,8,10,95,960.0,22.58,-937.42
+R_10,pricing_mispricing_regime_higher_lower,R_10 LOWER offset=50pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.28,2780,45.04,9,12,65,660.0,23.3,-636.7
+R_10,pricing_mispricing_regime_higher_lower,R_10 HIGHER offset=25pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.06,1387,45.57,7,10,32,330.0,25.53,-304.47
+R_10,pricing_mispricing_regime_higher_lower,R_10 LOWER offset=25pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.06,1387,49.17,8,9,25,260.0,18.45,-241.55
+R_10,pricing_mispricing_regime_higher_lower,R_10 HIGHER offset=50pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.17,1387,43.69,7,10,42,430.0,29.8,-400.2
+R_10,pricing_mispricing_regime_higher_lower,R_10 LOWER offset=50pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.17,1387,46.36,7,7,29,300.0,20.34,-279.66
+R_10,pricing_mispricing_regime_higher_lower,R_10 HIGHER offset=25pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.1,2893,44.42,8,10,58,590.0,28.24,-561.76
+R_10,pricing_mispricing_regime_higher_lower,R_10 LOWER offset=25pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.1,2893,47.25,8,9,43,440.0,89.72,-350.28
+R_10,pricing_mispricing_regime_higher_lower,R_10 HIGHER offset=50pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.28,2893,40.51,8,10,98,990.0,14.37,-975.63
+R_10,pricing_mispricing_regime_higher_lower,R_10 LOWER offset=50pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.28,2893,43.48,9,8,49,500.0,132.08,-367.92
+R_10,pricing_mispricing_regime_higher_lower,R_10 HIGHER offset=25pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.06,1453,44.05,7,8,39,400.0,12.76,-387.24
+R_10,pricing_mispricing_regime_higher_lower,R_10 LOWER offset=25pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.06,1453,50.38,9,9,8,90.0,13.07,-76.93
+R_10,pricing_mispricing_regime_higher_lower,R_10 HIGHER offset=50pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.17,1453,41.29,8,8,43,440.0,13.42,-426.58
+R_10,pricing_mispricing_regime_higher_lower,R_10 LOWER offset=50pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.17,1453,47.63,8,9,21,220.0,13.9,-206.1
+R_100,pricing_mispricing_regime_higher_lower,R_100 HIGHER offset=25pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,3.99,2864,22.91,9,5,268,2690.0,9.6,-2680.4
+R_100,pricing_mispricing_regime_higher_lower,R_100 LOWER offset=25pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,3.98,2864,23.6,9,5,259,2600.0,13.97,-2586.03
+R_100,pricing_mispricing_regime_higher_lower,R_100 HIGHER offset=50pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,11.04,2864,7.16,9,3,528,5290.0,4.0,-5286.0
+R_100,pricing_mispricing_regime_higher_lower,R_100 LOWER offset=50pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,11.05,2864,7.05,8,3,532,5330.0,36.56,-5293.44
+R_100,pricing_mispricing_regime_higher_lower,R_100 HIGHER offset=25pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,3.11,1424,29.56,10,4,79,800.0,7.64,-792.36
+R_100,pricing_mispricing_regime_higher_lower,R_100 LOWER offset=25pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,3.11,1424,31.39,8,6,92,930.0,43.22,-886.78
+R_100,pricing_mispricing_regime_higher_lower,R_100 HIGHER offset=50pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,5.92,1424,14.75,9,3,184,1850.0,9.6,-1840.4
+R_100,pricing_mispricing_regime_higher_lower,R_100 LOWER offset=50pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,5.92,1424,16.08,8,5,179,1800.0,13.94,-1786.06
+R_100,pricing_mispricing_regime_higher_lower,R_100 HIGHER offset=25pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,3.99,2764,22.21,13,5,239,2400.0,66.92,-2333.08
+R_100,pricing_mispricing_regime_higher_lower,R_100 LOWER offset=25pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,3.98,2764,23.12,9,5,245,2460.0,13.57,-2446.43
+R_100,pricing_mispricing_regime_higher_lower,R_100 HIGHER offset=50pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,11.04,2764,6.4,10,3,517,5180.0,9.6,-5170.4
+R_100,pricing_mispricing_regime_higher_lower,R_100 LOWER offset=50pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,11.05,2764,7.2,8,2,518,5190.0,9.6,-5180.4
+R_100,pricing_mispricing_regime_higher_lower,R_100 HIGHER offset=25pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,3.11,1403,29.22,8,6,105,1060.0,15.28,-1044.72
+R_100,pricing_mispricing_regime_higher_lower,R_100 LOWER offset=25pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,3.11,1403,30.22,8,5,98,990.0,9.6,-980.4
+R_100,pricing_mispricing_regime_higher_lower,R_100 HIGHER offset=50pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,5.92,1403,15.11,9,3,180,1810.0,7.2,-1802.8
+R_100,pricing_mispricing_regime_higher_lower,R_100 LOWER offset=50pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,5.92,1403,16.68,15,4,151,1520.0,9.6,-1510.4
+R_100,pricing_mispricing_regime_higher_lower,R_100 HIGHER offset=25pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,3.99,2899,23.39,9,6,235,2360.0,26.32,-2333.68
+R_100,pricing_mispricing_regime_higher_lower,R_100 LOWER offset=25pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,3.98,2899,23.21,10,4,251,2520.0,13.17,-2506.83
+R_100,pricing_mispricing_regime_higher_lower,R_100 HIGHER offset=50pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,11.04,2899,6.66,10,3,531,5320.0,8.8,-5311.2
+R_100,pricing_mispricing_regime_higher_lower,R_100 LOWER offset=50pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,11.05,2899,6.86,8,2,531,5320.0,9.6,-5310.4
+R_100,pricing_mispricing_regime_higher_lower,R_100 HIGHER offset=25pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,3.11,1436,29.04,8,8,90,910.0,97.43,-812.57
+R_100,pricing_mispricing_regime_higher_lower,R_100 LOWER offset=25pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,3.11,1436,30.08,7,6,86,870.0,9.64,-860.36
+R_100,pricing_mispricing_regime_higher_lower,R_100 HIGHER offset=50pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,5.92,1436,14.35,9,4,187,1880.0,17.41,-1862.59
+R_100,pricing_mispricing_regime_higher_lower,R_100 LOWER offset=50pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,5.92,1436,13.86,9,4,200,2010.0,4.0,-2006.0
+R_25,pricing_mispricing_regime_higher_lower,R_25 HIGHER offset=25pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.06,2950,47.73,7,8,52,530.0,64.99,-465.01
+R_25,pricing_mispricing_regime_higher_lower,R_25 LOWER offset=25pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.06,2950,46.54,7,10,61,620.0,4.59,-615.41
+R_25,pricing_mispricing_regime_higher_lower,R_25 HIGHER offset=50pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.18,2950,44.81,9,8,61,620.0,82.78,-537.22
+R_25,pricing_mispricing_regime_higher_lower,R_25 LOWER offset=50pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.18,2950,44.31,9,9,54,550.0,4.69,-545.31
+R_25,pricing_mispricing_regime_higher_lower,R_25 HIGHER offset=25pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.03,1485,50.3,7,11,19,200.0,111.69,-88.31
+R_25,pricing_mispricing_regime_higher_lower,R_25 LOWER offset=25pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.03,1485,45.79,6,7,35,360.0,29.83,-330.17
+R_25,pricing_mispricing_regime_higher_lower,R_25 HIGHER offset=50pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.11,1485,47.88,7,9,20,210.0,259.56,49.56
+R_25,pricing_mispricing_regime_higher_lower,R_25 LOWER offset=50pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.11,1485,44.51,6,7,42,430.0,35.78,-394.22
+R_25,pricing_mispricing_regime_higher_lower,R_25 HIGHER offset=25pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.06,2720,47.98,7,10,43,440.0,38.7,-401.3
+R_25,pricing_mispricing_regime_higher_lower,R_25 LOWER offset=25pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.06,2720,46.84,7,13,45,460.0,100.61,-359.39
+R_25,pricing_mispricing_regime_higher_lower,R_25 HIGHER offset=50pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.18,2720,44.96,8,9,53,540.0,19.5,-520.5
+R_25,pricing_mispricing_regime_higher_lower,R_25 LOWER offset=50pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.18,2720,44.34,8,10,48,490.0,135.78,-354.22
+R_25,pricing_mispricing_regime_higher_lower,R_25 HIGHER offset=25pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.03,1342,47.91,7,8,18,190.0,30.31,-159.69
+R_25,pricing_mispricing_regime_higher_lower,R_25 LOWER offset=25pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.03,1342,48.44,7,8,24,250.0,8.07,-241.93
+R_25,pricing_mispricing_regime_higher_lower,R_25 HIGHER offset=50pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.11,1342,45.75,7,8,27,280.0,17.28,-262.72
+R_25,pricing_mispricing_regime_higher_lower,R_25 LOWER offset=50pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.11,1342,46.87,7,8,25,260.0,8.18,-251.82
+R_25,pricing_mispricing_regime_higher_lower,R_25 HIGHER offset=25pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.06,2857,47.22,7,9,63,640.0,17.81,-622.19
+R_25,pricing_mispricing_regime_higher_lower,R_25 LOWER offset=25pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.06,2857,46.94,8,9,37,380.0,32.08,-347.92
+R_25,pricing_mispricing_regime_higher_lower,R_25 HIGHER offset=50pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.18,2857,44.63,8,9,71,720.0,19.74,-700.26
+R_25,pricing_mispricing_regime_higher_lower,R_25 LOWER offset=50pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.18,2857,44.38,8,8,59,600.0,36.64,-563.36
+R_25,pricing_mispricing_regime_higher_lower,R_25 HIGHER offset=25pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.03,1436,47.98,7,9,30,310.0,35.08,-274.92
+R_25,pricing_mispricing_regime_higher_lower,R_25 LOWER offset=25pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.03,1436,48.26,7,9,26,270.0,13.48,-256.52
+R_25,pricing_mispricing_regime_higher_lower,R_25 HIGHER offset=50pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.11,1436,46.31,7,7,30,310.0,39.88,-270.12
+R_25,pricing_mispricing_regime_higher_lower,R_25 LOWER offset=50pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.11,1436,46.24,7,7,30,310.0,11.46,-298.54
+R_50,pricing_mispricing_regime_higher_lower,R_50 HIGHER offset=25pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.1,2969,45.77,8,10,61,620.0,15.64,-604.36
+R_50,pricing_mispricing_regime_higher_lower,R_50 LOWER offset=25pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.1,2969,47.49,8,12,60,610.0,17.88,-592.12
+R_50,pricing_mispricing_regime_higher_lower,R_50 HIGHER offset=50pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.26,2969,42.78,8,10,90,910.0,16.98,-893.02
+R_50,pricing_mispricing_regime_higher_lower,R_50 LOWER offset=50pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.26,2969,44.06,8,9,80,810.0,21.53,-788.47
+R_50,pricing_mispricing_regime_higher_lower,R_50 HIGHER offset=25pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.05,1492,47.99,7,11,32,330.0,14.2,-315.8
+R_50,pricing_mispricing_regime_higher_lower,R_50 LOWER offset=25pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.05,1492,47.39,7,9,37,380.0,28.26,-351.74
+R_50,pricing_mispricing_regime_higher_lower,R_50 HIGHER offset=50pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.16,1492,46.11,8,9,29,300.0,15.81,-284.19
+R_50,pricing_mispricing_regime_higher_lower,R_50 LOWER offset=50pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,2.16,1492,45.17,8,8,40,410.0,14.59,-395.41
+R_50,pricing_mispricing_regime_higher_lower,R_50 HIGHER offset=25pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.1,2705,45.69,9,8,61,620.0,46.08,-573.92
+R_50,pricing_mispricing_regime_higher_lower,R_50 LOWER offset=25pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.1,2705,47.25,7,9,65,660.0,44.52,-615.48
+R_50,pricing_mispricing_regime_higher_lower,R_50 HIGHER offset=50pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.26,2705,43.33,9,7,66,670.0,13.98,-656.02
+R_50,pricing_mispricing_regime_higher_lower,R_50 LOWER offset=50pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.26,2705,44.03,7,8,74,750.0,56.21,-693.79
+R_50,pricing_mispricing_regime_higher_lower,R_50 HIGHER offset=25pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.05,1352,45.19,8,9,24,250.0,11.82,-238.18
+R_50,pricing_mispricing_regime_higher_lower,R_50 LOWER offset=25pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.05,1352,50.0,7,8,13,140.0,53.56,-86.44
+R_50,pricing_mispricing_regime_higher_lower,R_50 HIGHER offset=50pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.16,1352,42.97,7,6,38,390.0,12.3,-377.7
+R_50,pricing_mispricing_regime_higher_lower,R_50 LOWER offset=50pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,2.16,1352,47.49,7,8,15,160.0,186.78,26.78
+R_50,pricing_mispricing_regime_higher_lower,R_50 HIGHER offset=25pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.1,2853,47.28,8,13,66,670.0,20.24,-649.76
+R_50,pricing_mispricing_regime_higher_lower,R_50 LOWER offset=25pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.1,2853,46.44,8,13,66,670.0,11.4,-658.6
+R_50,pricing_mispricing_regime_higher_lower,R_50 HIGHER offset=50pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.26,2853,44.72,9,13,78,790.0,19.72,-770.28
+R_50,pricing_mispricing_regime_higher_lower,R_50 LOWER offset=50pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.26,2853,43.5,8,13,77,780.0,11.72,-768.28
+R_50,pricing_mispricing_regime_higher_lower,R_50 HIGHER offset=25pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.05,1419,48.2,7,11,34,350.0,12.18,-337.82
+R_50,pricing_mispricing_regime_higher_lower,R_50 LOWER offset=25pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.05,1419,47.08,8,12,37,380.0,30.62,-349.38
+R_50,pricing_mispricing_regime_higher_lower,R_50 HIGHER offset=50pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.16,1419,45.67,7,8,41,420.0,12.58,-407.42
+R_50,pricing_mispricing_regime_higher_lower,R_50 LOWER offset=50pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,2.16,1419,44.68,8,7,52,530.0,34.1,-495.9
+R_75,pricing_mispricing_regime_higher_lower,R_75 HIGHER offset=25pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,1.95,2904,51.45,6,15,57,580.0,30.18,-549.82
+R_75,pricing_mispricing_regime_higher_lower,R_75 LOWER offset=25pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,1.95,2904,48.55,7,12,60,610.0,15.34,-594.66
+R_75,pricing_mispricing_regime_higher_lower,R_75 HIGHER offset=50pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,1.95,2904,51.45,6,15,57,580.0,30.18,-549.82
+R_75,pricing_mispricing_regime_higher_lower,R_75 LOWER offset=50pips duration=5t when tick-vol regime=low: quoted payout vs conditional empirical probability,1.95,2904,48.55,7,12,60,610.0,15.34,-594.66
+R_75,pricing_mispricing_regime_higher_lower,R_75 HIGHER offset=25pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,1.95,1463,51.33,8,14,20,210.0,22.4,-187.6
+R_75,pricing_mispricing_regime_higher_lower,R_75 LOWER offset=25pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,1.95,1463,48.67,6,12,28,290.0,21.74,-268.26
+R_75,pricing_mispricing_regime_higher_lower,R_75 HIGHER offset=50pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,1.95,1463,51.33,8,14,20,210.0,22.4,-187.6
+R_75,pricing_mispricing_regime_higher_lower,R_75 LOWER offset=50pips duration=10t when tick-vol regime=low: quoted payout vs conditional empirical probability,1.95,1463,48.67,6,12,28,290.0,21.74,-268.26
+R_75,pricing_mispricing_regime_higher_lower,R_75 HIGHER offset=25pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,1.95,2721,51.08,7,10,29,300.0,157.32,-142.68
+R_75,pricing_mispricing_regime_higher_lower,R_75 LOWER offset=25pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,1.95,2721,48.92,8,10,46,470.0,43.46,-426.54
+R_75,pricing_mispricing_regime_higher_lower,R_75 HIGHER offset=50pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,1.95,2721,51.05,7,10,29,300.0,157.32,-142.68
+R_75,pricing_mispricing_regime_higher_lower,R_75 LOWER offset=50pips duration=5t when tick-vol regime=mid: quoted payout vs conditional empirical probability,1.95,2721,48.92,8,10,46,470.0,43.46,-426.54
+R_75,pricing_mispricing_regime_higher_lower,R_75 HIGHER offset=25pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,1.95,1337,49.74,6,9,39,400.0,36.16,-363.84
+R_75,pricing_mispricing_regime_higher_lower,R_75 LOWER offset=25pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,1.95,1337,50.26,8,10,10,110.0,29.86,-80.14
+R_75,pricing_mispricing_regime_higher_lower,R_75 HIGHER offset=50pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,1.95,1337,49.74,6,9,39,400.0,36.16,-363.84
+R_75,pricing_mispricing_regime_higher_lower,R_75 LOWER offset=50pips duration=10t when tick-vol regime=mid: quoted payout vs conditional empirical probability,1.95,1337,50.26,8,10,10,110.0,29.86,-80.14
+R_75,pricing_mispricing_regime_higher_lower,R_75 HIGHER offset=25pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,1.95,2902,49.17,7,11,42,430.0,34.22,-395.78
+R_75,pricing_mispricing_regime_higher_lower,R_75 LOWER offset=25pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,1.95,2902,50.83,7,9,44,450.0,110.74,-339.26
+R_75,pricing_mispricing_regime_higher_lower,R_75 HIGHER offset=50pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,1.95,2902,49.17,7,11,42,430.0,34.22,-395.78
+R_75,pricing_mispricing_regime_higher_lower,R_75 LOWER offset=50pips duration=5t when tick-vol regime=high: quoted payout vs conditional empirical probability,1.95,2902,50.83,7,9,44,450.0,110.74,-339.26
+R_75,pricing_mispricing_regime_higher_lower,R_75 HIGHER offset=25pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,1.95,1463,48.19,7,12,20,210.0,18.44,-191.56
+R_75,pricing_mispricing_regime_higher_lower,R_75 LOWER offset=25pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,1.95,1463,51.74,7,8,10,110.0,67.12,-42.88
+R_75,pricing_mispricing_regime_higher_lower,R_75 HIGHER offset=50pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,1.95,1463,48.19,7,12,20,210.0,18.44,-191.56
+R_75,pricing_mispricing_regime_higher_lower,R_75 LOWER offset=50pips duration=10t when tick-vol regime=high: quoted payout vs conditional empirical probability,1.95,1463,51.74,7,8,10,110.0,67.12,-42.88

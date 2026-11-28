@@ -1,0 +1,10 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+[project]
+name = "deriv-alpha-search"
+version = "0.1.0"
+description = "Automated, statistically rigorous strategy search for Deriv synthetic indices"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
